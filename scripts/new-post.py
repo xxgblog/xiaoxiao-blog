@@ -35,7 +35,7 @@ except ImportError:
     sys.exit("缺少依赖：pip3 install markdown")
 
 ROOT = Path(__file__).resolve().parent.parent
-BASE_URL = "https://xiaoxiaoge.com"
+BASE_URL = "https://xxdblog.com"
 
 CATEGORIES = {
     "reading": ("tag--salmon", "读书笔记"),
