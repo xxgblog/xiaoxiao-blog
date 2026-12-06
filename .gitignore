@@ -1,0 +1,8 @@
+.DS_Store
+**/.DS_Store
+
+# 文章草稿与原始图片（体积大，且已由 iCloud 备份；发布产物在 posts/ 与 assets/）
+content/
+
+__pycache__/
+*.pyc

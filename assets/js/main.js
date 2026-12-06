@@ -1,0 +1,167 @@
+// 小小的 Blog — 交互脚本
+(function () {
+  "use strict";
+
+  // 移动端菜单
+  var body = document.body;
+  var toggle = document.querySelector(".menu-toggle");
+  var nav = document.querySelector(".nav");
+
+  if (toggle && nav) {
+    toggle.addEventListener("click", function () {
+      var open = body.classList.toggle("menu-open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+
+    nav.addEventListener("click", function (event) {
+      if (event.target.closest("a")) {
+        body.classList.remove("menu-open");
+        toggle.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && body.classList.contains("menu-open")) {
+        body.classList.remove("menu-open");
+        toggle.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+
+  // 写作页筛选
+  var filters = document.querySelectorAll("[data-filter]");
+  var rows = document.querySelectorAll("[data-category]");
+
+  if (filters.length && rows.length) {
+    filters.forEach(function (button) {
+      button.addEventListener("click", function () {
+        var filter = button.getAttribute("data-filter");
+
+        filters.forEach(function (item) {
+          item.classList.toggle("is-active", item === button);
+          item.setAttribute("aria-pressed", item === button ? "true" : "false");
+        });
+
+        rows.forEach(function (row) {
+          var category = row.getAttribute("data-category");
+          var show = filter === "all" || category === filter;
+          row.classList.toggle("is-hidden", !show);
+        });
+      });
+    });
+
+    // 从导航的 #reading / #life / #photo 等锚点进入时，自动应用筛选
+    function applyHashFilter() {
+      var hash = window.location.hash.replace("#", "");
+      var initialFilter = hash && document.querySelector('[data-filter="' + hash + '"]');
+      if (initialFilter) {
+        initialFilter.click();
+      }
+    }
+
+    applyHashFilter();
+    window.addEventListener("hashchange", applyHashFilter);
+  }
+
+  // 滚动进入
+  var revealItems = document.querySelectorAll(".reveal");
+
+  function revealInView() {
+    revealItems.forEach(function (item) {
+      var rect = item.getBoundingClientRect();
+      if (rect.top < window.innerHeight && rect.bottom > 0) {
+        item.classList.add("is-visible");
+      }
+    });
+  }
+
+  if (revealItems.length && "IntersectionObserver" in window) {
+    var observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0, rootMargin: "0px 0px -40px 0px" }
+    );
+
+    revealItems.forEach(function (item) {
+      observer.observe(item);
+    });
+
+    revealInView();
+    window.addEventListener("load", revealInView);
+  } else {
+    revealItems.forEach(function (item) {
+      item.classList.add("is-visible");
+    });
+  }
+  // 首页文章卡片：整卡可点击
+  document.querySelectorAll(".essay-card").forEach(function (card) {
+    var link = card.querySelector("a[href]");
+    if (!link) return;
+    card.style.cursor = "pointer";
+    card.addEventListener("click", function (event) {
+      if (event.target.closest("a")) return;
+      window.location.href = link.getAttribute("href");
+    });
+  });
+
+  // 文章目录
+  var articleBody = document.querySelector(".article-body");
+
+  if (articleBody && window.matchMedia("(min-width: 1360px)").matches) {
+    var headings = articleBody.querySelectorAll("h2, h3");
+
+    if (headings.length >= 2) {
+      var toc = document.createElement("nav");
+      toc.className = "article-toc";
+      toc.setAttribute("aria-label", "文章目录");
+
+      var tocLabel = document.createElement("p");
+      tocLabel.className = "toc-label";
+      tocLabel.textContent = "目录";
+      toc.appendChild(tocLabel);
+
+      var tocList = document.createElement("ol");
+      headings.forEach(function (heading, index) {
+        var id = "sec-" + (index + 1);
+        heading.id = id;
+
+        var item = document.createElement("li");
+        item.className = "toc-item toc-item--" + heading.tagName.toLowerCase();
+
+        var link = document.createElement("a");
+        link.href = "#" + id;
+        link.textContent = heading.textContent;
+        item.appendChild(link);
+        tocList.appendChild(item);
+      });
+
+      toc.appendChild(tocList);
+      document.body.appendChild(toc);
+
+      var tocLinks = toc.querySelectorAll("a");
+      if ("IntersectionObserver" in window) {
+        var spy = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                tocLinks.forEach(function (link) {
+                  link.classList.toggle("is-active", link.getAttribute("href") === "#" + entry.target.id);
+                });
+              }
+            });
+          },
+          { rootMargin: "-90px 0px -70% 0px", threshold: 0 }
+        );
+        headings.forEach(function (heading) {
+          spy.observe(heading);
+        });
+      }
+    }
+  }
+})();

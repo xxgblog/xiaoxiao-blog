@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>写作 — 小小的 Blog</title>
+  <meta name="description" content="小小的写作档案：读书笔记、成长随笔、生活切片、摄影手记、商业与公益。">
+  <meta property="og:title" content="写作 — 小小的 Blog">
+  <meta property="og:description" content="长文与随笔，关于阅读、生活、工作与那些说不清的事。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="小小的 Blog" href="feed.xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html" aria-label="小小的 Blog 首页">
+        <svg class="logo-mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M16 28V10"/><path d="M16 18c-4.6 0-7.2-2.6-7.2-7.2 4.6 0 7.2 2.6 7.2 7.2Z"/><path d="M16 14c0-4.6 2.6-7.2 7.2-7.2 0 4.6-2.6 7.2-7.2 7.2Z"/><path d="M16 24c3.7 0 5.8-1.7 5.8-4.8-3.7 0-5.8 1.7-5.8 4.8Z"/>
+        </svg>
+        <span>小小</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="site-nav"><span></span></button>
+<nav class="nav" id="site-nav" aria-label="主导航">
+        <div class="nav-item">
+          <a href="writing.html" aria-haspopup="true" aria-current="page">随笔 <span class="chevron">▾</span></a>
+          <div class="megamenu">
+            <div class="megamenu-grid">
+              <a href="photography.html"><h3>摄影</h3><p>来时路与年度影像</p></a>
+              <a href="writing.html#reading"><h3>读书笔记</h3><p>纸上山河，字里春秋</p></a>
+              <a href="writing.html#life"><h3>成长随笔</h3><p>电影、哲学、生活与婚姻</p></a>
+              <a href="writing.html#goodthings"><h3>好物与公益</h3><p>愿意免费分享的东西</p></a>
+            </div>
+          </div>
+        </div>
+        <a href="reading.html">书与乐</a>
+        <a href="projects.html">项目</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container page">
+    <header class="page-head reveal">
+      <span class="eyebrow">106 篇文章，长在花园里</span>
+      <h1>写作，是把想不明白的事，<br>慢慢想明白。</h1>
+      <p class="lede">这里没有固定的更新频率。读到一本好书，遇到一件小事，或者只是夜里想说点什么，就写下来。</p>
+      <div class="page-meta">
+        <span>本站收录 106 篇 · 均有全文</span>
+        <span>更新至 2026.12</span>
+      </div>
+    </header>
+
+    <div class="filters reveal" role="group" aria-label="按分类筛选文章">
+      <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">全部</button>
+      <button class="filter-btn" type="button" data-filter="reading" aria-pressed="false">读书</button>
+      <button class="filter-btn" type="button" data-filter="life" aria-pressed="false">随笔</button>
+      <button class="filter-btn" type="button" data-filter="photo" aria-pressed="false">摄影</button>
+      <button class="filter-btn" type="button" data-filter="work" aria-pressed="false">商业</button>
+      <button class="filter-btn" type="button" data-filter="welfare" aria-pressed="false">公益</button>
+      <button class="filter-btn" type="button" data-filter="goodthings" aria-pressed="false">好物</button>
+    </div>
+
+    <section class="archive reveal" aria-label="文章列表">
+      <a class="archive-row" data-category="photo" href="posts/fuguang-lveying.html">
+        <span class="archive-date">2026.12.03</span>
+        <div class="archive-main"><h2>这浮光掠影，虽不足以致敬真实，但已是我此刻能给出的全部诚恳</h2><p>一次街头人像拍摄之后的自省：镜头可以靠近，人心之间却始终隔着一段海。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">摄影手记</span><span>阅读 →</span></div>
+      </a>
+
+      <a class="archive-row" data-category="reading" href="posts/lun-sheying.html">
+        <span class="archive-date">2026.11.25</span>
+        <div class="archive-main"><h2>《论摄影》</h2><p>苏珊·桑塔格。摄影如何把世界变成一张张可被消费的图像。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/bofeng-yubogu.html">
+        <span class="archive-date">2026.11.25</span>
+        <div class="archive-main"><h2>《波峰与波谷》</h2><p>阎步克。在制度与政治的波动里看历史。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/understanding-a-photograph.html">
+        <span class="archive-date">2026.11.22</span>
+        <div class="archive-main"><h2>《理解一张照片》</h2><p>约翰·伯格。一张照片，是摄影师的一次决断。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/2026-restart.html">
+        <span class="archive-date">2026.10.30</span>
+        <div class="archive-main"><h2>2026 年的再出发</h2><p>站在 2026 年的门口，重新整理过去一年的得失与下一年的方向。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="work" href="posts/wsv1mi.html">
+        <span class="archive-date">2026.10.09</span>
+        <div class="archive-main"><h2>南大本硕卤面君：利他，最终还是利己！</h2><p>一场关于职场发展、利他与长期主义的分享。</p></div>
+        <div class="archive-side"><span class="tag tag--sea">职业</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="work" href="posts/consultant-7-years.html">
+        <span class="archive-date">2026.09.23</span>
+        <div class="archive-main"><h2>一个独立顾问的咨询手记：创业7年，我是这样解构职业的</h2><p>什么在驱动你成功？你能带走什么？——决定职业天花板与长期价值的关键。</p></div>
+        <div class="archive-side"><span class="tag tag--sea">职业与商业</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/ndtt74zrhnbi0ctd.html">
+        <span class="archive-date">2026.08.01</span>
+        <div class="archive-main"><h2>公开课《美学》· 杨宁一刷笔记</h2><p>尼采的思想受叔本华很大，大学期间读过叔本华的《作为意志和表象的世界》，据说尼采很喜欢，一晚上读完了。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">课程笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/gvlv7p8b25ctgei4.html">
+        <span class="archive-date">2026.07.30</span>
+        <div class="archive-main"><h2>对认知的新认知</h2><p>此前写过关于认知的一篇思考，现在可以说彻底否定了下面这个文章里的认识。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="photo" href="posts/photography-taste.html">
+        <span class="archive-date">2026.07.26</span>
+        <div class="archive-main"><h2>审美，可能是AI无法“涌现”的最后一公里</h2><p>AI 时代，审美和品味为什么更难被替代？从摄影出发，借电影练习观看，也练习把自己放回画面里。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">摄影手记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/personal-manual.html">
+        <span class="archive-date">2026.07.25</span>
+        <div class="archive-main"><h2>来时路已远，去向还未定：小小的一份个人使用说明书</h2><p>我是邦帮BBSide 的创建者，自从 2016 年开始写东西开始对外笔名为小小</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/caili.html">
+        <span class="archive-date">2026.07.20</span>
+        <div class="archive-main"><h2>我们无法苛责那些把「彩礼」当成「生育补偿」的女孩们</h2><p>女性的生育困境，不只是“钱”的问题。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/au29ru5s4pkrto5g.html">
+        <span class="archive-date">2026.07.09</span>
+        <div class="archive-main"><h2>概念认识：门第与官僚，阶层与阶级</h2><p>读《波峰与波谷》时，对门第、官僚、阶层与阶级几个概念做的一次梳理。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">历史笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/cxfpqsnx1os5e1a1.html">
+        <span class="archive-date">2026.07.08</span>
+        <div class="archive-main"><h2>一个女人、一张权力网、一部乱世史</h2><p>这两三年里，断断续续摸了摸哲学和历史方面的书。像《邓小平时代》《天朝的崩溃》《苏格兰》《中国历代政治得失》《东晋门阀政治》《魏晋南北朝》《波峰波谷》，完全没开封的还有《中国通史》《隋唐五代史》…</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">历史笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="work" href="posts/resume-language-bubble.html">
+        <span class="archive-date">2026.07.08</span>
+        <div class="archive-main"><h2>简历的“语言泡沫”：那些被困住的高材生</h2><p>最近2 天，与一位同学（具体学历背景不便公开，总而言之，言而总之是一位非常优秀的同学，就读学校在US.News排名高居前15）合作，将ta的学术简历和留学申请期间的简历进行整合，优化成针对两个…</p></div>
+        <div class="archive-side"><span class="tag tag--sea">职业与商业</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="goodthings" href="posts/gbatncnc4ta2l4ra.html">
+        <span class="archive-date">2026.07.05</span>
+        <div class="archive-main"><h2>10道祛湿汤粥食谱</h2><p>排骨250g、薏米30g、赤小豆25g、茯苓块15g（约5粒）、去核大枣4颗、生姜4片</p></div>
+        <div class="archive-side"><span class="tag">好物分享</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/mrtvpp0m92dwql56.html">
+        <span class="archive-date">2026.07.04</span>
+        <div class="archive-main"><h2>人是不会改变的，除非……</h2><p>图：为了彻底践行 GTD 理念下的 PARA文件管理法，特意做了个牌子提醒自己</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="goodthings" href="posts/file-management.html">
+        <span class="archive-date">2026.06.29</span>
+        <div class="archive-main"><h2>从“文件混乱”到“心中有数”：一套与GTD深度结合的个人文件管理系统</h2><p>一个不会「设计和写作」的「咨询师」不是好的「产品人」，做正确的事，用心做。20260610_效能_零混乱、秒找到：基于 GTD 理念的 PARA 文件管理法_v3.0.pdf</p></div>
+        <div class="archive-side"><span class="tag">好物分享</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/sufei-de-shijie.html">
+        <span class="archive-date">2026.06.29</span>
+        <div class="archive-main"><h2>《苏菲的世界》</h2><p>乔斯坦·贾德。一部可以慢慢走的哲学史。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="goodthings" href="posts/sbi4inuh00o169pp.html">
+        <span class="archive-date">2026.06.16</span>
+        <div class="archive-main"><h2>宝宝水果安全食用指南（按含糖量排序）</h2><p>适用年龄： 约17-18个月 核心原则： 优先当季、新鲜、完整的天然水果，拒绝果汁和果干。</p></div>
+        <div class="archive-side"><span class="tag">好物分享</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/wiuwzbdi6ch2n4x8.html">
+        <span class="archive-date">2026.06.08</span>
+        <div class="archive-main"><h2>「历史书单」以史为鉴：从帝国兴衰中领悟组织治理规律</h2><p>制度史框架。精辟阐述汉、唐、宋、明、清核心制度的运作与得失，是理解传统治理逻辑的基石。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/hpg2gwgu1s8b15ax.html">
+        <span class="archive-date">2026.06.02</span>
+        <div class="archive-main"><h2>AI自学入门笔记（输出物）</h2><p>让机器能像人一样思考、学习和解决问题的科学与技术。它是一个总称，涵盖所有相关的领域。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">学习笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/xnys51g41p884gds.html">
+        <span class="archive-date">2026.05.23</span>
+        <div class="archive-main"><h2>一文说清楚NPD有关的那些事</h2><p>自恋型人格障碍（NPD）是一种复杂的精神障碍，其概念经历了从神话隐喻到临床诊断、从单一维度到多面谱系的百年演变。 系统梳理其科学研究与发展过程，可以清晰地看到以下几个关键阶段。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/kdhbawmw2vyc5yod.html">
+        <span class="archive-date">2026.05.14</span>
+        <div class="archive-main"><h2>30岁后常听的一些曲目和作品集锦</h2><p>Shepherd Moons, Watermark</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/night-study.html">
+        <span class="archive-date">2026.04.25</span>
+        <div class="archive-main"><h2>深夜推开那扇门之后</h2><p>前几天读了一篇文章《谁都能看懂、谁都能学会、谁都能操作的家居配色秘诀》，还做了些笔记。也不知是哪里来的兴致，便拿书房做了一回实践。这件事本不在今年的计划里，但动手重新布置了一番之后，竟对这间小…</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/camus-47.html">
+        <span class="archive-date">2026.04.01</span>
+        <div class="archive-main"><h2>我想了解的那个人，47 岁就去世了</h2><p>是我读了他的《局外人》《西西弗神话》两部作品后，唯一一位想探求更多关于他本人境况的一位作家。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="work" href="posts/sk3s5p.html">
+        <span class="archive-date">2026.03.15</span>
+        <div class="archive-main"><h2>亿欧创始人：回国还是不回国，这个决策太重要</h2><p>不少 留学生 朋友发私信咨询，我再统一说几句我的个人看法。</p></div>
+        <div class="archive-side"><span class="tag tag--sea">商业</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/yvgmqkvgd7hnmnoz.html">
+        <span class="archive-date">2026.03.15</span>
+        <div class="archive-main"><h2>知识图谱学习笔记</h2><p>哲学家柏拉图把知识（Knowledge）定义为“Justified True Belief”，即知识需要满足三个核心要素：合理性（Justified）、真实性（True）和被相信（Believ…</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">学习笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="work" href="posts/ipfa8xoyic4zytbn.html">
+        <span class="archive-date">2026.03.15</span>
+        <div class="archive-main"><h2>SaaS发展历程：天下之事，合久必分，分久必合</h2><p>天下之事，合久必分，分久必合，物极必反，否极泰来。</p></div>
+        <div class="archive-side"><span class="tag tag--sea">商业</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/2025-happiness.html">
+        <span class="archive-date">2026.01.15</span>
+        <div class="archive-main"><h2>2025 年的幸福与憧憬</h2><p>今天是 2025 年1 月 13 日，比往年晚了近一个月，才创建 2025 年的行动文档。之所以如此缓慢，一方面是因为还没有想清楚今年的主要目标都有什么，另一方面，是因为预产期临近，外加开始筹…</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="work" href="posts/offer-choice.html">
+        <span class="archive-date">2026.01.09</span>
+        <div class="archive-main"><h2>选Offer最危险的，是以为自己在选公司（一个重新定义Offer选择的视角）</h2><p>如图所示，这是我辅导的一个 Offer 选择案例，当时没有公开分享，是因为考虑到一些可能的风险，现在重新拿出来，权当是药引子，本意并非分析 Case 本身，而是我现在对选 Offer 这个问题…</p></div>
+        <div class="archive-side"><span class="tag tag--sea">职业与商业</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/wdqf26.html">
+        <span class="archive-date">2026.01.05</span>
+        <div class="archive-main"><h2>《远见》</h2><p>布赖恩·费瑟斯通豪 · 读书笔记。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/wwlztz.html">
+        <span class="archive-date">2026.01.04</span>
+        <div class="archive-main"><h2>《系统之美》</h2><p>德内拉·梅多斯 · 读书笔记。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/qha1k7.html">
+        <span class="archive-date">2026.01.04</span>
+        <div class="archive-main"><h2>《学会提问》</h2><p>尼尔·布朗和斯图尔特·基利 · 读书笔记。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/esk3a0.html">
+        <span class="archive-date">2026.01.04</span>
+        <div class="archive-main"><h2>《谈美》</h2><p>朱光潜 · 读书笔记。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="work" href="posts/oph7gg.html">
+        <span class="archive-date">2025.12.26</span>
+        <div class="archive-main"><h2>30岁，年薪50万的人，他们都做对了什么？</h2><p>借两位学员的故事，系统化的聊聊职业发展这个问题，争取不负众望，对得起如此浮夸的标题。</p></div>
+        <div class="archive-side"><span class="tag tag--sea">职业</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/weijin-nanbeichao.html">
+        <span class="archive-date">2025.12.18</span>
+        <div class="archive-main"><h2>《魏晋南北朝史》</h2><p>王仲荦。在乱世里看门第、官僚与人的处境。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/fawzge2sh7cwc841.html">
+        <span class="archive-date">2025.12.02</span>
+        <div class="archive-main"><h2>《一种人生观》</h2><p>欲是一个天然的事物，它本来无所谓善恶，他自是那个样子。他之不可谓为善或恶，正如山水之不可谓为善或恶一样。后来因为欲之冲突而求和，所求之和，又不能尽包诸欲，于…</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/meuy4tqru7gglb4q.html">
+        <span class="archive-date">2025.11.09</span>
+        <div class="archive-main"><h2>AI学习计划</h2><p>AI学习计划</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/lslhgqzg0n2fsca3.html">
+        <span class="archive-date">2025.10.25</span>
+        <div class="archive-main"><h2>时间在高原上流淌成夜</h2><p>夜间高原上的搜寻不再是简单的刑侦任务，而是一场精心设计的存在主义仪式。警察、医生、检察官、犯人，每个人都扮演着被命运（或体制）抛入荒诞剧场的角色。他们重复着…</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/eqtsukm7is0u2yea.html">
+        <span class="archive-date">2025.10.18</span>
+        <div class="archive-main"><h2>暮色中的专车，与一位前民警的漂泊人生</h2><p>那是初夏时节，阳光透过高楼间的缝隙洒下来，在人行道上切割出明明暗暗的格子。女儿刚满半岁，在我怀里不安分地扭动，她还不明白为什么今天爸爸妈妈的话这么少。那天，…</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/hl522b0zzxa9l3w8.html">
+        <span class="archive-date">2025.07.29</span>
+        <div class="archive-main"><h2>罗翔：我们画不出完美的圆，为何还要追寻？</h2><p>这是一期许知远访谈罗翔的节目笔记，根据个人偏好做两部分记录。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/sua3uohapx893kqa.html">
+        <span class="archive-date">2025.07.10</span>
+        <div class="archive-main"><h2>种籽时间：写给半岁女儿的书桌絮语</h2><p>西安七月的骄阳，烘烤着长安大学修远楼，东南角一间阶梯教室，冷气压不住空气的沉滞。我踱着小碎步，从后门走入教室，摊开汉娜·阿伦特的《人的境况》，试图沉入那关于“行动”、“劳动”、“工作”及“公共…</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/motycmw7bpmvylsl.html">
+        <span class="archive-date">2025.06.26</span>
+        <div class="archive-main"><h2>《人的境况》</h2><p>在听西方文论公开课时，获悉阿伦特是20 世纪，知名女性学者之一，其他两位是克里斯蒂娃、波伏娃。于是就有兴趣了。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/nziwxbv4o8dwxczm.html">
+        <span class="archive-date">2025.06.25</span>
+        <div class="archive-main"><h2>眸中暖漪：一声呼唤，融我半世风霜</h2><p>夜，像一匹吸饱了墨汁的地毯，温柔地覆盖了下来。城市的喧嚣被窗棂过滤了多半，只剩下元之的呼吸声——刚刚被奶香安抚，即将坠入酣梦。她蜷缩的姿势，像一颗饱满的种子，积蓄着破土而出的力量，日益蓬勃的灵…</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="photo" href="posts/kza4u2dba666b7no.html">
+        <span class="archive-date">2025.06.24</span>
+        <div class="archive-main"><h2>他的镜头里，藏着我们说不出的孤独</h2><p>我们疲于奔命，做出好似大有可为的假象，每天早上我都有绝妙的想法，整天却都在无所事事。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">摄影手记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/xktm1cwcy02vgpzt.html">
+        <span class="archive-date">2025.06.14</span>
+        <div class="archive-main"><h2>陇南的风，吹过西安的窗（女儿5个月啦）</h2><p>150ml 的奶，从 22:32 吃到了 23:20，元之，可真的是细嚼慢咽……终于吃完了，长舒一口气，缓缓地把你靠在斜坡枕上，这样你会舒服一些，我又担心刚吃完奶胡乱爬动，左侧放了一个决明子枕…</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/ip87un.html">
+        <span class="archive-date">2025.06.03</span>
+        <div class="archive-main"><h2>「装修」万科金域缇香</h2><p>首次动笔是 2022 年 2 月 16 日，此时距离交房，近 4 个月的时间，当开始学习装修相关的专业知识啦，提前谋划，到时候就不会脚忙手乱，瞎出牌了，加油~</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/gt7a5q8mxonenmhu.html">
+        <span class="archive-date">2025.05.16</span>
+        <div class="archive-main"><h2>《逃避自由》</h2><p>同《爱的艺术》[美]艾里希·弗洛姆一样，都是通过《西方文论》公开课相遇。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/etqpnil6n1f8di79.html">
+        <span class="archive-date">2025.02.20</span>
+        <div class="archive-main"><h2>《爱的艺术》</h2><p>人类需要克服分离，通过结合获取某种安全感，这是产生爱的一个基础。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/dhwsxqrpsp1vodki.html">
+        <span class="archive-date">2025.02.08</span>
+        <div class="archive-main"><h2>2024 年的蜕变与担当</h2><p>2024 年的年度复盘：饮食、运动、工作与生活里的那些具体改变。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/ngwr7e.html">
+        <span class="archive-date">2024.10.09</span>
+        <div class="archive-main"><h2>公开课《文学理论》杨宁（二刷笔记）</h2><p>意外发现的一部宝藏，中国人民大学杨宁老师的32 讲《文学理论》</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">课程笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="work" href="posts/zggne5ugzkuerzdw.html">
+        <span class="archive-date">2024.09.08</span>
+        <div class="archive-main"><h2>数据分析人，如做职业规划？</h2><p>最近有不少同学在后台问我数据分析的职业发展相关，这里先列一个简易大纲。它更多是以我所在的互联网行业展开的。</p></div>
+        <div class="archive-side"><span class="tag tag--sea">职业与商业</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/clawzegrzttngg3e.html">
+        <span class="archive-date">2024.06.12</span>
+        <div class="archive-main"><h2>王德峰公开课《资本论》学习笔记</h2><p>关注我的老朋友知道，从2023 年开始，随着我的成长，我的阅读内容，也逐渐从经济、商业、管理、市场、设计、产品，转向了文哲史，20023 年主要读历史，掺杂…</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">课程笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/rvgck9.html">
+        <span class="archive-date">2024.06.03</span>
+        <div class="archive-main"><h2>到底如何提高工作效率？没想到很多人都错了！</h2><p>要说提高工作效率，很多人一下子能想到很多方法，如最常见的：</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="work" href="posts/zep9hw.html">
+        <span class="archive-date">2024.05.31</span>
+        <div class="archive-main"><h2>从零开始了解推荐系统全貌</h2><p>用一篇文章，把推荐系统的全貌讲清楚。</p></div>
+        <div class="archive-side"><span class="tag tag--sea">职业与商业</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/fgv1yxmgwtrgd4oi.html">
+        <span class="archive-date">2024.05.17</span>
+        <div class="archive-main"><h2>《西西弗神话》</h2><p>早已知晓的作者，但已经忘记是什么时候知道加缪的了，只是如今才开始阅读他的作品，倒没有特别的目的和理由。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/yqorv21ighd41n4c.html">
+        <span class="archive-date">2024.04.27</span>
+        <div class="archive-main"><h2>罗翔：别让“读书”成为逃避现实的手段</h2><p>这个世界并不美好，我们经常看到令人伤心、愤怒的新闻。每天的工作和生活也不尽愉快，甚至十分厌倦，职场不如意，情感也没有着落。很多人用读书来逃避现实，当我们沉浸…</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/cswexx.html">
+        <span class="archive-date">2024.03.20</span>
+        <div class="archive-main"><h2>《毛选》</h2><p>一个不会设计的咨询师不是一个好的产品人，做正确的事，用心做。——邦帮的小小哥</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/sbo0yhvouh1gewno.html">
+        <span class="archive-date">2024.03.16</span>
+        <div class="archive-main"><h2>2023 年的人生OKR与碎光</h2><p>计划，也就是我们对时间的最佳分配，这是生活里的技术问题。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/eagkpfb62bgg7e2a.html">
+        <span class="archive-date">2024.03.10</span>
+        <div class="archive-main"><h2>《太多值得思考的事物》</h2><p>索尔贝娄(1915～2005)，美国作家。主要作品有长篇小说《奥吉玛琪历险记》、《赫索格》、《洪堡的礼物》等。1976年作品《赫索格》获诺贝尔文学奖。他的作…</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="work" href="posts/amwyezend9pxvbal.html">
+        <span class="archive-date">2024.02.07</span>
+        <div class="archive-main"><h2>何谓好产品？</h2><p>大约1年前，我所在的部门和某互联网社区合作发起了一轮招聘，目标是产品经理，我是这轮招聘的面试官之一。当时在网站上提了一些问题作为「笔试题」，用来对候选人做第…</p></div>
+        <div class="archive-side"><span class="tag tag--sea">职业与商业</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/nonepo.html">
+        <span class="archive-date">2024.02.02</span>
+        <div class="archive-main"><h2>为什么别人总觉得你讲话无逻辑：到底什么是结构化思考与表达？</h2><p>22 年 4 月 13 日，上午11点~12点和我的一位学员复盘，毫无例外，聊到了结构化思考和表达，因为这是在面试中非常非常重要，可以说直接决定能否通过面试的能力。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="work" href="posts/msn891eq2ccwabad.html">
+        <span class="archive-date">2024.01.10</span>
+        <div class="archive-main"><h2>美团张川：做了8年平台，我总结了平台的5道坎</h2><p>文章发表于2019年8月19日出版的《财经》杂志 未经授权 不得转载 中国互联网20年，所有的大小巨头无一例外，都是平台。大行业不一定能产生大公司，但是大平…</p></div>
+        <div class="archive-side"><span class="tag tag--sea">职业与商业</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/srya6rpylsmvym4z.html">
+        <span class="archive-date">2024.01.05</span>
+        <div class="archive-main"><h2>两性婚育专题系列（二）《关于婚育，现代人为什么摇摆不定？》</h2><p>关于两性关系、爱情、婚姻的思考，自始至终，我都基于这样一个大前提，那就是：人们其实是渴望和谐、有爱、愉悦的两性关系的，更是期待爱情和婚姻的。只是碍于，理想中的两性关系、爱情、婚姻，创造起来异常…</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="work" href="posts/hzd50adxuuwqq41v.html">
+        <span class="archive-date">2023.12.28</span>
+        <div class="archive-main"><h2>「播客」组织进化论 E67《6 种高频职业困境与解法》聆听笔记</h2><p>播客地址E67｜携隐：6种高频职业困境及解法，如下是学习笔记~</p></div>
+        <div class="archive-side"><span class="tag tag--sea">职业与商业</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/rbfdurkbihaafol6.html">
+        <span class="archive-date">2023.12.08</span>
+        <div class="archive-main"><h2>《远处的青山》</h2><p>在选购《恶之花》的时候，发现的这本书，简单看了介绍，正好缺一本睡觉前看的散文，相比大块头的小说，如《</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/iegqxr.html">
+        <span class="archive-date">2023.11.21</span>
+        <div class="archive-main"><h2>甘川之行，暂停一偶，待有他时，重启之</h2><p>甘川之行，暂停一偶，待有他时，重启之。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/at12vlrgb7vp7xfp.html">
+        <span class="archive-date">2023.11.07</span>
+        <div class="archive-main"><h2>《悉达多》</h2><p>突然清楚：他，一个已切实苏醒和初生之人，必须彻底从头开始生活。在这个清晨，在他离开祗树给孤独园，离开世尊佛陀的清晨，他已完全觉醒。他已走上自我之路。于他而言…</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/mvak46.html">
+        <span class="archive-date">2023.11.05</span>
+        <div class="archive-main"><h2>两性婚育专题系列（一）《如若可以，你是否毅然决然选择独身？》</h2><p>在回答：“如若可以，你是否毅然决然选择独身？”这一问题前，我想先写写「婚姻」这个严肃的话题。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/aq411bmsmkg0thxm.html">
+        <span class="archive-date">2023.11.04</span>
+        <div class="archive-main"><h2>西安记 | 楼高不见故乡路，回看不再少年时（多图）</h2><p>人生短促日月如梭，好比晨露一般，转瞬即逝，我们紧跟着时间的洪流，也还是看不清岁月的容颜。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/gltxq1l3xowo319i.html">
+        <span class="archive-date">2023.10.10</span>
+        <div class="archive-main"><h2>《先知》</h2><p>没有人会为你们揭示什么，除了那在你们知识的晨曦中半睡半醒的东西。 教师在圣殿的阴影下行走，在他的随从中间，传授的不是他的智慧，而是他的信仰和爱。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/apa8yz2w164dovoh.html">
+        <span class="archive-date">2023.10.08</span>
+        <div class="archive-main"><h2>《天朝的崩溃》</h2><p>再研究，本身就已经假设此前的研究并不是最终的，而是有很多不足之处的，所以，再研究本身也就意味着某种批判。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/iglaca.html">
+        <span class="archive-date">2023.09.15</span>
+        <div class="archive-main"><h2>面对人生重大决策，如何做出明智的选择？</h2><p>“我没有足够的权力建议你，应该选择什么，但如果你愿意聆听的话，我可以告诉你如何决策。”</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="work" href="posts/tyh23t.html">
+        <span class="archive-date">2023.07.10</span>
+        <div class="archive-main"><h2>马克·安德森：职业规划之教育和技能</h2><p>晚 8 点04分，有一位同学在邦帮职场学堂的产品求职训练营《📒大厂产品上岸50讲》，看了王慧文的清华产品课第三讲，并在文末感叹，这一讲真的是太有用了。有点自大的说，这是意料之中的，前年（202…</p></div>
+        <div class="archive-side"><span class="tag tag--sea">职业与商业</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/mktyb9.html">
+        <span class="archive-date">2023.07.06</span>
+        <div class="archive-main"><h2>选择大于努力？只说对了一半</h2><p>我们常说「选择大于努力」，一直以来我也非常认同这个观点。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/lfdb0pnb4hun0dqb.html">
+        <span class="archive-date">2023.07.06</span>
+        <div class="archive-main"><h2>《我的几何人生》</h2><p>当你觉得你的人生不知道往什么方向发展的时候，不妨读读人物传记。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/bhia9lb1qb05fwlt.html">
+        <span class="archive-date">2023.06.17</span>
+        <div class="archive-main"><h2>《卡拉马佐夫兄弟》</h2><p>期初了解到这本书，是源于罗翔，只知道其伟大，但没有阅读的欲望。直到今年（23年）结识了现在的女朋友，她不仅读过，还对其很是推崇，时常重读，一开始在她家读了《…</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/nahd40we96a0oll3.html">
+        <span class="archive-date">2023.05.26</span>
+        <div class="archive-main"><h2>《中国历代政治得失》</h2><p>2010~2020 的这个 10 年，我专注于个人效能的提升，2020~2030 期间，我的成长要从个人效能，转向外部环境认识，这就是我为什么开始阅读历史书…</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/qlssdmbimblebwun.html">
+        <span class="archive-date">2023.05.10</span>
+        <div class="archive-main"><h2>《乡土中国》</h2><p>了解乡土社会到现代社会的过程中，主要的变化有哪些，这些变化对个人和家庭有什么冲击</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="work" href="posts/rak5of.html">
+        <span class="archive-date">2023.03.30</span>
+        <div class="archive-main"><h2>硅谷职场教练尼基尔·辛加尔：跳槽如何选公司</h2><p>除了收入、发展、团队、文化，发展阶段也很重要</p></div>
+        <div class="archive-side"><span class="tag tag--sea">职业与商业</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="work" href="posts/xmk1cr.html">
+        <span class="archive-date">2023.02.14</span>
+        <div class="archive-main"><h2>复盘 | 踏入职场的第一个5年里，都做了些什么？</h2><p>浙大郑强教授说，真正的老师，是爱学生的。在创业之前，没有这样的感触，现在真的理解了，因为我有时候也扮演这个老师的角色。</p></div>
+        <div class="archive-side"><span class="tag tag--sea">职业与商业</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/dna2xl.html">
+        <span class="archive-date">2023.01.29</span>
+        <div class="archive-main"><h2>2022 年的迁徙与充电</h2><p>在 2022 年的门口，问自己：这一年要怎么过？</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/pqezlg.html">
+        <span class="archive-date">2023.01.28</span>
+        <div class="archive-main"><h2>什么是认知？它是怎么来的？及与“行动”的关系是什么？</h2><p>认知是什么？在我看来，就是你对一件事的理解深度，以及对同类事情理解的广度。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/zspvcu7zquhym01s.html">
+        <span class="archive-date">2023.01.25</span>
+        <div class="archive-main"><h2>《苏轼传》</h2><p>“制科”不同于三年一次的“进士”、“明经”一类的“常举”，是由皇帝特别下诏并亲自主持、为选拔非常人才而特设的一种考试（制，皇帝的命令）。应试制科，须经大臣举…</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/zyoemu.html">
+        <span class="archive-date">2022.12.24</span>
+        <div class="archive-main"><h2>10 年后，我重读钱钟书的《围城》……</h2><p>和大多数人一样，读《围城》不止一次，倒不是我多会鉴赏文学，多喜欢文学，更不是因为作者言辞华美，令我如痴如醉，仅仅因为我也是围城中的万千一人罢了。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/rk4hgl7bmfgr4czi.html">
+        <span class="archive-date">2022.12.22</span>
+        <div class="archive-main"><h2>《东晋门阀政治》</h2><p>从 2023 年开始，即我毕业第 7 年，成长重心由自我认知、个人效能逐渐转移到环境认知、行业洞察，读历史便是了解我们当今时代的一种方式</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/kdygms.html">
+        <span class="archive-date">2022.12.16</span>
+        <div class="archive-main"><h2>《苏格兰》</h2><p>这本书是 2 年前读《穷查理宝典》时，芒格推荐的一部作品，买来之后，翻了几页，便开始了北漂生活，一度搁置了，今年想重新读读，作为 2021 年的开局吧。</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/akv6i3.html">
+        <span class="archive-date">2022.12.15</span>
+        <div class="archive-main"><h2>故乡，一个我们容易忽略，但终究会深藏于心的地方</h2><p>分享一篇2018年春节在家写的旧文，聊聊故乡。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/if0ihz.html">
+        <span class="archive-date">2022.10.14</span>
+        <div class="archive-main"><h2>“你有多爱我？”为什么不是个好问题？</h2><p>16 年10 月前，也就是刚刚毕业一年多点，我没有养成很好的学习习惯，误以为学习就是翻书，浏览各类文章等，直到我开始写总结，同时也在 2016 年 10 月开了个人公众号不定期分享，我才逐渐养…</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/we504s.html">
+        <span class="archive-date">2022.09.18</span>
+        <div class="archive-main"><h2>在微信，取悦自己之前</h2><p>两年前读过这篇文章，今日（22.9.17）重读，但与第一次有所不同，1、特意进行了摘录，在飞书、语雀、备忘录进行了备份；2、格外思考了一些段落或句子。我想这次阅读才算是完整的输入（学习的第一步…</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/rttozs.html">
+        <span class="archive-date">2022.05.07</span>
+        <div class="archive-main"><h2>《文章作法》</h2><p>一个不会设计的咨询师不是一个好的产品人，做正确的事，用心做。——邦帮的小小哥</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/cnzxzx.html">
+        <span class="archive-date">2022.05.05</span>
+        <div class="archive-main"><h2>《给青年的十二封信》</h2><p>一个不会设计的咨询师不是一个好的产品人，做正确的事，用心做。——邦帮的小小哥</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/gdda55.html">
+        <span class="archive-date">2022.04.20</span>
+        <div class="archive-main"><h2>耶鲁大学精神医学博士后琳子鹅厂分享《如何提升专注力与创造力》学习笔记</h2><p>一个不会设计的咨询师不是一个好的产品人，做正确的事，用心做。——邦帮的小小哥</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/pc737v.html">
+        <span class="archive-date">2022.04.11</span>
+        <div class="archive-main"><h2>「购房记」🏠以我的亲身经历，和雀友聊聊“如何选房”这件事</h2><p>记得一位老师的微信签名是：感性做人，理性做事。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/wfgq67.html">
+        <span class="archive-date">2022.04.06</span>
+        <div class="archive-main"><h2>小马宋：广告业为什么不酷了？分析其中的原因以及我的建议</h2><p>学习并摘录这篇文章，主要的动机是用来劝退想去广告公司搬砖的同学，于我来说，互联网出现的时候，我就判断传统广告业就有这一天，虽然大学毕业的时候，我也拜读过奥格威的《一个广告人的自白》，曾经还很膜…</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="work" href="posts/igzwdv.html">
+        <span class="archive-date">2022.03.31</span>
+        <div class="archive-main"><h2>团队工作复盘模板</h2><p>目的和目标不一样，我读 xxx 书是为了通过写作能力，这是目的，而目标是我要在 3 个月内掌握撰写商业文书的思路，并完成 10 篇 1500~2000 字的商业案例分享笔记。</p></div>
+        <div class="archive-side"><span class="tag tag--sea">职业与商业</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/pnh6q9.html">
+        <span class="archive-date">2022.03.30</span>
+        <div class="archive-main"><h2>什么样的人足以成为你一辈子的“亲密合作伙伴”？</h2><p>这里说的“合作”，是广义层面的，情侣、同事、事业队友、朋友内核其实都是合作。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/cl0yds.html">
+        <span class="archive-date">2022.03.21</span>
+        <div class="archive-main"><h2>语雀有哪些值得关注的博主？</h2><p>首先当我们说某人是有趣的灵魂时，属于一种评论，非事实性描述，这一点是前提。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/lse9k4.html">
+        <span class="archive-date">2022.03.06</span>
+        <div class="archive-main"><h2>如何科学有效地学习？</h2><p>了解自己&amp;学会如何学习，是我们生存的基础，这两年感觉太明显了。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/gf4e0n.html">
+        <span class="archive-date">2022.02.16</span>
+        <div class="archive-main"><h2>消费者价值的30个要素：层次结构（The Elements of Value）</h2><p>分享一篇影响消费者价值要素的文章，原文地址https://hbr.org/2016/09/the-elements-of-value</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="work" href="posts/lz1ogv.html">
+        <span class="archive-date">2022.02.16</span>
+        <div class="archive-main"><h2>我拿到了猿辅导战略Offer，现在去算49年入国军吗？</h2><p>一个不会设计的咨询师不是一个好的产品人，做正确的事，用心做。——邦帮的小小哥</p></div>
+        <div class="archive-side"><span class="tag tag--sea">职业与商业</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/now12q.html">
+        <span class="archive-date">2022.02.11</span>
+        <div class="archive-main"><h2>完成你的比赛，便是全部意义！</h2><p>“我的祖国，把我从7000英里外送到这里，不是让我开始比赛，而是要我完成比赛。”——约翰·斯蒂芬·阿赫瓦里（John Stephen Akhwari）</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/ws9g8g.html">
+        <span class="archive-date">2022.02.06</span>
+        <div class="archive-main"><h2>2022年要关注的10个物联网技术趋势</h2><p>从产业与技术的角度，梳理 2022 年值得关注的 10 个物联网趋势。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="reading" href="posts/yn3h0p.html">
+        <span class="archive-date">2021.11.12</span>
+        <div class="archive-main"><h2>《掌控习惯》</h2><p>去年通过公众号，意外认识了网易有道的一位 CTO，详细履历，我不是很清楚，也没过多关注，只知道本科是华中科技大学，硕士在清华，360 早期员工，现在在网易有…</p></div>
+        <div class="archive-side"><span class="tag tag--salmon">读书笔记</span><span>阅读 →</span></div>
+      </a>
+      <a class="archive-row" data-category="life" href="posts/gl29vf.html">
+        <span class="archive-date">2021.10.17</span>
+        <div class="archive-main"><h2>我和语雀的小欢喜呀</h2><p>嗨，亲爱的你来了，希望我这么称呼你，别介意哦。</p></div>
+        <div class="archive-side"><span class="tag tag--gold">生活随笔</span><span>阅读 →</span></div>
+      </a>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">
+            <svg class="logo-mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 28V10"/><path d="M16 18c-4.6 0-7.2-2.6-7.2-7.2 4.6 0 7.2 2.6 7.2 7.2Z"/><path d="M16 14c0-4.6 2.6-7.2 7.2-7.2 0 4.6-2.6 7.2-7.2 7.2Z"/><path d="M16 24c3.7 0 5.8-1.7 5.8-4.8-3.7 0-5.8 1.7-5.8 4.8Z"/></svg>
+            <span>小小</span>
+          </a>
+          <p>阅读、生活与创造。这里是一座慢慢生长的数字花园。</p>
+        </div>
+        <div class="footer-links">
+          <a href="writing.html">随笔</a><a href="reading.html">读书</a><a href="music.html">音乐</a><a href="photography.html">摄影</a><a href="projects.html">项目</a><a href="about.html">关于</a><a href="https://www.yuque.com/erudite" target="_blank" rel="noopener">语雀</a><a href="https://www.douban.com/people/xxdgs" target="_blank" rel="noopener">豆瓣</a><a href="feed.xml">RSS</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 小小 · 写于西安 · 秦汉新城</span>
+        <span>文字采用 CC BY-NC-SA 4.0 许可 · 微信公众号「小小的 Blog」</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

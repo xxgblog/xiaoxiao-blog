@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>观看 — 小小的摄影</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/viewer.css">
+</head>
+<body class="viewer">
+  <header class="viewer-bar">
+    <a class="viewer-back" href="photography.html">← 摄影</a>
+    <div class="viewer-title" id="viewer-title">来时路</div>
+    <div class="viewer-count" id="viewer-count"></div>
+  </header>
+
+  <main class="viewer-stage" id="viewer-stage" tabindex="0">
+    <button class="viewer-arrow viewer-arrow--prev" id="prev" type="button" aria-label="上一张">←</button>
+    <figure class="viewer-figure">
+      <img id="viewer-image" src="" alt="">
+      <figcaption id="viewer-caption"></figcaption>
+    </figure>
+    <button class="viewer-arrow viewer-arrow--next" id="next" type="button" aria-label="下一张">→</button>
+
+    <div class="viewer-empty" id="viewer-empty" hidden>
+      <p id="viewer-empty-text">这一年的照片还在整理中。</p>
+      <a href="photography.html">← 回到摄影</a>
+    </div>
+  </main>
+
+  <div class="viewer-progress" aria-hidden="true"><span id="viewer-progress-bar"></span></div>
+  <p class="viewer-hint">滚动鼠标滚轮 · 或按 ← → 翻看 · Esc 退出</p>
+
+  <script src="assets/js/photos.js"></script>
+  <script src="assets/js/viewer.js"></script>
+</body>
+</html>
