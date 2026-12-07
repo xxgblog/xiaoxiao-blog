@@ -2519,7 +2519,7 @@ body.menu-open .menu-toggle span::after {
 /* ---------- Article ---------- */
 
 .article-shell {
-  max-width: 760px;
+  max-width: 900px;
   margin: 0 auto;
 }
 
@@ -2782,9 +2782,9 @@ body.menu-open .menu-toggle span::after {
 .article-toc {
   position: fixed;
   top: 50%;
-  left: max(8px, calc(50vw - 764px));
+  left: max(8px, calc(50vw - 794px));
   transform: translateY(-50%);
-  width: clamp(276px, calc(50vw - 412px), 360px);
+  width: 320px;
   max-height: calc(100vh - 160px);
   overflow-y: auto;
   z-index: 5;
@@ -2836,7 +2836,7 @@ body.menu-open .menu-toggle span::after {
   border-left-color: var(--plum);
 }
 
-@media (max-width: 1359px) {
+@media (max-width: 1619px) {
   .article-toc {
     display: none;
   }

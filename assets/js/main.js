@@ -113,7 +113,7 @@
   // 文章目录
   var articleBody = document.querySelector(".article-body");
 
-  if (articleBody && window.matchMedia("(min-width: 1360px)").matches) {
+  if (articleBody && window.matchMedia("(min-width: 1620px)").matches) {
     var headings = articleBody.querySelectorAll("h2, h3");
 
     if (headings.length >= 2) {
