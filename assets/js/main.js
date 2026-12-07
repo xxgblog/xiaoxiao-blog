@@ -43,8 +43,8 @@
         });
 
         rows.forEach(function (row) {
-          var category = row.getAttribute("data-category");
-          var show = filter === "all" || category === filter;
+          var categories = (row.getAttribute("data-category") || "").split(/\s+/);
+          var show = filter === "all" || categories.indexOf(filter) !== -1;
           row.classList.toggle("is-hidden", !show);
         });
       });
