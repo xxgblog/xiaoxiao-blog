@@ -83,12 +83,49 @@ window.PHOTO_SERIES = {
       { src: "assets/img/photography/2026-50.jpg", caption: "浐灞湿地公园", alt: "浐灞湿地公园的风景" }
     ]
   },
-  "2025": {
-    title: "2025 年度影像",
+  "2027": {
+    title: "2027 年度影像",
     photos: []
   },
-  "2024": {
-    title: "2024 年度影像",
-    photos: []
+  older: {
+    title: "更久",
+    photos: [
+      { src: "assets/img/photography/older-01.jpg", caption: "上海 · 南京 · 2018", alt: "和妹妹游玩上海与南京" },
+      { src: "assets/img/photography/older-02.jpg", caption: "上海 · 南京 · 2018", alt: "和妹妹游玩上海与南京" },
+      { src: "assets/img/photography/older-03.jpg", caption: "上海 · 南京 · 2018", alt: "和妹妹游玩上海与南京" },
+      { src: "assets/img/photography/older-04.jpg", caption: "上海 · 南京 · 2018", alt: "和妹妹游玩上海与南京" },
+      { src: "assets/img/photography/older-05.jpg", caption: "上海 · 南京 · 2018", alt: "和妹妹游玩上海与南京" },
+      { src: "assets/img/photography/older-06.jpg", caption: "上海 · 南京 · 2018", alt: "和妹妹游玩上海与南京" },
+      { src: "assets/img/photography/older-07.jpg", caption: "上海 · 南京 · 2018", alt: "和妹妹游玩上海与南京" },
+      { src: "assets/img/photography/older-08.jpg", caption: "上海 · 南京 · 2018", alt: "和妹妹游玩上海与南京" },
+      { src: "assets/img/photography/older-09.jpg", caption: "上海 · 南京 · 2018", alt: "和妹妹游玩上海与南京" },
+      { src: "assets/img/photography/older-10.jpg", caption: "上海 · 南京 · 2018", alt: "和妹妹游玩上海与南京" },
+      { src: "assets/img/photography/older-11.jpg", caption: "上海 · 南京 · 2018", alt: "和妹妹游玩上海与南京" },
+      { src: "assets/img/photography/older-12.jpg", caption: "故宫 · 2019", alt: "妹妹、老爸和我在故宫" },
+      { src: "assets/img/photography/older-13.jpg", caption: "故宫 · 2019", alt: "妹妹、老爸和我在故宫" },
+      { src: "assets/img/photography/older-14.jpg", caption: "故宫 · 2019", alt: "妹妹、老爸和我在故宫" },
+      { src: "assets/img/photography/older-15.jpg", caption: "故宫 · 2019", alt: "妹妹、老爸和我在故宫" },
+      { src: "assets/img/photography/older-16.jpg", caption: "南锣鼓巷 · 2019", alt: "北京南锣鼓巷" },
+      { src: "assets/img/photography/older-17.jpg", caption: "人大校园 · 2019", alt: "人大校园里的 Jasmine" },
+      { src: "assets/img/photography/older-18.jpg", caption: "人大校园 · 2019", alt: "人大校园里的 Jasmine" },
+      { src: "assets/img/photography/older-19.jpg", caption: "张家界 · 2019", alt: "和妹妹游玩张家界" },
+      { src: "assets/img/photography/older-20.jpg", caption: "北戴河 · 2019", alt: "朋友闫娟在北戴河" },
+      { src: "assets/img/photography/older-21.jpg", caption: "北戴河 · 2019", alt: "朋友闫娟在北戴河" },
+      { src: "assets/img/photography/older-22.jpg", caption: "故宫的雪 · 2020", alt: "雪后的故宫" },
+      { src: "assets/img/photography/older-23.jpg", caption: "故宫的雪 · 2020", alt: "雪后的故宫" },
+      { src: "assets/img/photography/older-24.jpg", caption: "鲁迅博物馆 · 2022", alt: "和 kk 游玩鲁迅博物馆" },
+      { src: "assets/img/photography/older-25.jpg", caption: "鲁迅博物馆 · 2022", alt: "和 kk 游玩鲁迅博物馆" },
+      { src: "assets/img/photography/older-26.jpg", caption: "鲁迅博物馆 · 2022", alt: "和 kk 游玩鲁迅博物馆" },
+      { src: "assets/img/photography/older-27.jpg", caption: "北平的春 · 2022", alt: "北平的春天" },
+      { src: "assets/img/photography/older-28.jpg", caption: "北平的春 · 2022", alt: "北平的春天" },
+      { src: "assets/img/photography/older-29.jpg", caption: "北平的春 · 2022", alt: "北平的春天" },
+      { src: "assets/img/photography/older-30.jpg", caption: "北平的春 · 2022", alt: "北平的春天" },
+      { src: "assets/img/photography/older-31.jpg", caption: "北平的春 · 2022", alt: "北平的春天" },
+      { src: "assets/img/photography/older-32.jpg", caption: "北平的春 · 2022", alt: "北平的春天" },
+      { src: "assets/img/photography/older-33.jpg", caption: "北平的春 · 2022", alt: "北平的春天" },
+      { src: "assets/img/photography/older-34.jpg", caption: "外婆家的猫 · 2022", alt: "外婆家的猫" },
+      { src: "assets/img/photography/older-35.jpg", caption: "外婆家的猫 · 2022", alt: "外婆家的猫" },
+      { src: "assets/img/photography/older-36.jpg", caption: "外婆家的猫 · 2022", alt: "外婆家的猫" }
+    ]
   }
 };
