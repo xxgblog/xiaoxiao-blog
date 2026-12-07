@@ -2631,6 +2631,8 @@ body.menu-open .menu-toggle span::after {
 }
 
 .article-body img {
+  width: 100%;
+  height: auto;
   margin: 2em 0;
   border-radius: var(--radius);
 }
@@ -2666,11 +2668,11 @@ body.menu-open .menu-toggle span::after {
 }
 
 .article-body table {
-  display: block;
+  display: table;
   width: 100%;
   margin: 2em 0;
-  overflow-x: auto;
   border-collapse: collapse;
+  table-layout: auto;
   font-family: var(--sans);
   font-size: 13px;
   line-height: 1.65;
@@ -2682,11 +2684,28 @@ body.menu-open .menu-toggle span::after {
   border: 1px solid var(--line);
   vertical-align: top;
   text-align: left;
+  overflow-wrap: break-word;
 }
 
 .article-body th {
   background: var(--paper-tint);
   font-weight: 600;
+}
+
+
+.article-body .table-scroll {
+  margin: 2em 0;
+  overflow-x: auto;
+}
+
+.article-body .table-scroll table {
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .article-body .table-scroll table {
+    min-width: 680px;
+  }
 }
 
 .article-body h4 {
