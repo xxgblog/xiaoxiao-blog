@@ -5,8 +5,16 @@
     <link>https://xxdblog.com/</link>
     <description>阅读、生活与创造。一座慢慢生长的数字花园。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 08 Dec 2026 00:00:00 +0800</lastBuildDate>
     <atom:link href="https://xxdblog.com/feed.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>如何面对必逝的生命与流动的时间？</title>
+      <link>https://xxdblog.com/posts/life-time.html</link>
+      <guid>https://xxdblog.com/posts/life-time.html</guid>
+      <pubDate>Mon, 08 Dec 2026 00:00:00 +0800</pubDate>
+      <description>从摄影出发，谈谈必逝的生命与流动的时间。</description>
+    </item>
 
     <item>
       <title>《论摄影》</title>
