@@ -54,12 +54,52 @@ curl -s -o /dev/null -w "%{http_code}\n" https://xxdblog.com/posts/<slug>
 
 ## 五、发布后（Google / Bing）
 
-- [ ] Push 后等 1–2 分钟，确认线上页面可访问（`200`）。
+- [ ] Push 后等 **3–5 分钟**（Cloudflare 连接 GitHub 自动构建），再确认线上页面可访问（`200`）；不要过早判定部署失败。
 - [ ] Google Search Console → 网址检查 → 粘贴 `https://xxdblog.com/posts/<slug>` → **请求编入索引**（每资源每天约 10 条额度）。
 - [ ] Bing Webmaster 会自动跟随 sitemap，无需每次手动提交。
 - [ ] 站点地图状态可在 GSC「索引 → 站点地图」查看，新 URL 一般几天内被发现。
 
-## 六、几条硬规则
+## 六、Cloudflare 与收录排查
+
+- [ ] **SSL/TLS → Edge Certificates**：开启 **Always Use HTTPS**（否则 `http://` 也会直接 200，多一个协议副本）与 **HSTS**。
+- [ ] **Rules → Redirect Rules**：`www.xxdblog.com` → `https://xxdblog.com` 301，且条件用 `http.host eq "www.xxdblog.com"`，不能用「所有请求」。
+- [ ] 不要开启会拦爬虫的强拦截（Bot Fight Mode / Block AI bots 的激进模式）；Googlebot、Bingbot 必须能拿到 `200`。
+- [ ] 新域名普遍需要 **1–4 周**才进入索引，期间不要反复改架构、改 canonical、改 sitemap。
+- [ ] 加速收录靠**外链**：语雀主页、豆瓣、GitHub bio 放 `https://xxdblog.com`，比等 sitemap 快得多。
+- [ ] 判断是否被收录：搜索引擎搜 `site:xxdblog.com`，有结果即已收录。
+
+### 一键体检
+
+```bash
+# 1. 模拟 Googlebot 抓取（应为 200 且体积正常）
+curl -s -o /dev/null -A "Mozilla/5.0 (compatible; Googlebot/2.1)" \
+  -w "%{http_code} %{size_download}\n" https://xxdblog.com/
+
+# 2. 全量校验 sitemap：每条都要 200，且 canonical 指向自身
+python3 - <<'PY'
+import re, urllib.request, concurrent.futures
+UA = "Mozilla/5.0 (Macintosh) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
+def get(u):
+    return urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=25)
+urls = re.findall(r"<loc>([^<]+)</loc>", get("https://xxdblog.com/sitemap.xml").read().decode())
+def hit(u):
+    try:
+        b = get(u).read(6000).decode("utf-8", "ignore")
+        c = re.search(r'<link rel="canonical" href="([^"]+)"', b)
+        return (u, 200, c.group(1) if c else "NO-CANONICAL")
+    except Exception as e:
+        return (u, getattr(e, "code", "ERR"), str(e)[:40])
+bad = [r for r in concurrent.futures.ThreadPoolExecutor(10).map(hit, urls)
+       if r[1] != 200 or (r[2] != "NO-CANONICAL" and r[2].rstrip("/") != r[0].rstrip("/"))]
+print("共", len(urls), "条，异常", len(bad)); [print(x) for x in bad[:10]]
+PY
+
+# 3. 协议与跳转
+curl -s -o /dev/null -w "http: %{http_code} -> %{redirect_url}\n" http://xxdblog.com/
+curl -sI https://www.xxdblog.com/ | grep -iE "^HTTP|^location"
+```
+
+## 七、几条硬规则
 
 - 规范域名只用 `https://xxdblog.com`（不带 www）；`www` 由 Cloudflare 301 跳主域。
 - 站内链接可以继续写 `.html`（线上会 307），但 canonical / og:url / sitemap / feed 一律写无扩展名。
