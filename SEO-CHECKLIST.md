@@ -64,4 +64,4 @@ curl -s -o /dev/null -w "%{http_code}\n" https://xxdblog.com/posts/<slug>
 - 规范域名只用 `https://xxdblog.com`（不带 www）；`www` 由 Cloudflare 301 跳主域。
 - 站内链接可以继续写 `.html`（线上会 307），但 canonical / og:url / sitemap / feed 一律写无扩展名。
 - 图片放进 `assets/img/posts/<slug>/`，不要引用外站图片（微信、语雀的图会失效）。
-- 新增文章如果用 `scripts/new-post.py` 生成，它的模板还没有 canonical / twitter / JSON-LD，需按第一节补齐后再提交。
+- 新增文章优先用 `python3 scripts/new-post.py content/<文件夹>`：模板已带 canonical、og:url、绝对地址封面、Twitter 卡片、BlogPosting 结构化数据与「创建/更新」双日期，并自动更新写作页、RSS（只保留 20 条）和 sitemap（无扩展名地址）；生成后只需核对描述长度与封面图是否为正文首图。

@@ -24,6 +24,7 @@ content/<文件夹>/index.md 的写法：
 import argparse
 import datetime
 import html as htmlmod
+import json
 import re
 import shutil
 import sys
@@ -60,9 +61,27 @@ POST_TEMPLATE = """<!doctype html>
   <meta property="og:title" content="{{TITLE}} — 小小的 Blog">
   <meta property="og:description" content="{{DESC}}">
   <meta property="og:type" content="article">
+  <link rel="canonical" href="{{URL}}">
+  <meta name="robots" content="index,follow">
+  <meta name="author" content="小小">
+  <meta property="og:url" content="{{URL}}">
+  <meta property="og:site_name" content="小小的 Blog">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="{{IMG}}">
+  <meta property="og:image:alt" content="{{IMG_ALT}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{TITLE}} — 小小的 Blog">
+  <meta name="twitter:description" content="{{DESC}}">
+  <meta name="twitter:image" content="{{IMG}}">
+  <meta property="article:published_time" content="{{DATE_ISO}}T00:00:00+08:00">
+  <meta property="article:modified_time" content="{{DATE_ISO}}T00:00:00+08:00">
+  <meta property="article:author" content="小小">
   <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="application/rss+xml" title="小小的 Blog" href="../feed.xml">
   <link rel="stylesheet" href="../assets/css/style.css">
+  <script type="application/ld+json">
+{{JSONLD}}
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
@@ -79,7 +98,7 @@ POST_TEMPLATE = """<!doctype html>
           <a href="../writing.html" aria-haspopup="true" aria-current="page">随笔 <span class="chevron">▾</span></a>
           <div class="megamenu">
             <div class="megamenu-grid">
-              <a href="../photography.html"><h3>摄影</h3><p>来时路与年度影像</p></a>
+              <a href="../photography.html"><h3>摄影</h3><p>人生Moment与年度影像</p></a>
               <a href="../writing.html#reading"><h3>读书笔记</h3><p>纸上山河，字里春秋</p></a>
               <a href="../writing.html#life"><h3>成长随笔</h3><p>电影、哲学、生活与婚姻</p></a>
               <a href="../writing.html#goodthings"><h3>好物与公益</h3><p>愿意免费分享的东西</p></a>
@@ -99,7 +118,7 @@ POST_TEMPLATE = """<!doctype html>
       <header class="article-head reveal">
         <span class="eyebrow">{{TAG}} · {{DATE}}</span>
         <h1>{{TITLE}}</h1>
-        <div class="article-meta"><span>小小</span><span>约 {{WORDS}} 字</span><span>{{MINUTES}} 分钟阅读</span><span>{{DATE}}</span></div>
+        <div class="article-meta"><span>小小</span><span>约 {{WORDS}} 字</span><span>{{MINUTES}} 分钟阅读</span><span>创建 {{DATE}}</span><span>更新 {{DATE}}</span></div>
       </header>
 
       <div class="article-body">
@@ -230,6 +249,58 @@ def xml_escape(text):
             .replace(">", "&gt;").replace('"', "&quot;"))
 
 
+DEFAULT_COVER = f"{BASE_URL}/assets/img/xiaocheng-night.jpg"
+
+
+def cover_image(md_html):
+    """取正文第一张图作为社交分享封面，返回 (绝对地址, alt)。"""
+    match = re.search(r'<img[^>]*\ssrc="([^"]+)"[^>]*>', md_html)
+    if not match:
+        return DEFAULT_COVER, "小小的 Blog"
+    src = match.group(1)
+    if src.startswith(("http://", "https://")):
+        return src, "文章配图"
+    path = src[3:] if src.startswith("../") else src.lstrip("./")
+    alt = re.search(r'alt="([^"]*)"', match.group(0))
+    return f"{BASE_URL}/{path}", (alt.group(1).strip() if alt and alt.group(1).strip() else "文章配图")
+
+
+def build_jsonld(title, summary, url, date, image):
+    """生成 BlogPosting + BreadcrumbList 结构化数据。"""
+    ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "BlogPosting",
+                "headline": title,
+                "description": summary,
+                "image": [image],
+                "datePublished": date.isoformat(),
+                "dateModified": date.isoformat(),
+                "author": {"@type": "Person", "name": "小小", "@id": f"{BASE_URL}/#person"},
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "小小的 Blog",
+                    "url": f"{BASE_URL}/",
+                    "logo": {"@type": "ImageObject", "url": f"{BASE_URL}/assets/img/favicon.svg"},
+                },
+                "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+                "isPartOf": {"@type": "Blog", "name": "小小的 Blog", "url": f"{BASE_URL}/writing"},
+                "inLanguage": "zh-CN",
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "首页", "item": f"{BASE_URL}/"},
+                    {"@type": "ListItem", "position": 2, "name": "写作", "item": f"{BASE_URL}/writing"},
+                    {"@type": "ListItem", "position": 3, "name": title, "item": url},
+                ],
+            },
+        ],
+    }
+    return json.dumps(ld, ensure_ascii=False, indent=2)
+
+
 def update_writing(meta, slug, date, summary, dry_run):
     path = ROOT / "writing.html"
     html = path.read_text(encoding="utf-8")
@@ -242,7 +313,7 @@ def update_writing(meta, slug, date, summary, dry_run):
 
     if f'href="posts/{slug}.html"' not in html:
         row = (
-            f'      <a class="archive-row" data-category="{meta.get("category", "life")}" href="posts/{slug}.html">\n'
+            f'      <a class="archive-row" data-category="{meta.get("category", "life")}" data-date="{date:%Y.%m.%d}" href="posts/{slug}.html">\n'
             f'        <span class="archive-date">{date:%Y.%m.%d}</span>\n'
             f'        <div class="archive-main"><h2>{htmlmod.escape(meta["title"])}</h2><p>{htmlmod.escape(summary)}</p></div>\n'
             f'        <div class="archive-side">{tag_html}<span>阅读 →</span></div>\n'
@@ -270,7 +341,7 @@ def update_writing(meta, slug, date, summary, dry_run):
 def update_feed(meta, slug, date, summary, dry_run):
     path = ROOT / "feed.xml"
     xml = path.read_text(encoding="utf-8")
-    url = f"{BASE_URL}/posts/{slug}.html"
+    url = f"{BASE_URL}/posts/{slug}"
     if url in xml:
         return []
 
@@ -290,6 +361,10 @@ def update_feed(meta, slug, date, summary, dry_run):
         sys.exit("feed.xml 结构变化：找不到 atom:link，已中止。")
     xml = re.sub(r"<lastBuildDate>.*?</lastBuildDate>",
                  f"<lastBuildDate>{stamp}</lastBuildDate>", xml)
+    # 只保留最新 20 条
+    items = re.findall(r"    <item>.*?</item>\n", xml, re.S)
+    for old_item in items[20:]:
+        xml = xml.replace(old_item, "", 1)
     if not dry_run:
         path.write_text(xml, encoding="utf-8")
     return ["RSS 新增一条"]
@@ -298,7 +373,7 @@ def update_feed(meta, slug, date, summary, dry_run):
 def update_sitemap(slug, date, dry_run):
     path = ROOT / "sitemap.xml"
     xml = path.read_text(encoding="utf-8")
-    url = f"{BASE_URL}/posts/{slug}.html"
+    url = f"{BASE_URL}/posts/{slug}"
     if url in xml:
         return []
     entry = (f'  <url><loc>{url}</loc><lastmod>{date:%Y-%m-%d}</lastmod>'
@@ -356,11 +431,19 @@ def main():
         summary += "…"
 
     head = POST_TEMPLATE
+    url = f"{BASE_URL}/posts/{slug}"
+    img, img_alt = cover_image(md_html)
+    jsonld = build_jsonld(meta["title"], summary, url, date, img)
     for key, value in {
         "TITLE": htmlmod.escape(meta["title"]),
         "DESC": htmlmod.escape(summary),
         "TAG": htmlmod.escape(meta.get("tag") or CATEGORIES[category][1]),
         "DATE": f"{date:%Y.%m.%d}",
+        "DATE_ISO": date.isoformat(),
+        "URL": url,
+        "IMG": img,
+        "IMG_ALT": htmlmod.escape(img_alt),
+        "JSONLD": jsonld,
         "WORDS": str(words),
         "MINUTES": str(minutes),
         "BODY": md_html.rstrip(),
