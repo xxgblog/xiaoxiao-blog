@@ -63,6 +63,41 @@
     window.addEventListener("hashchange", applyHashFilter);
   }
 
+  // 列表按「最新更新」排序：更新过的文章排到最前，并显示更新日期
+  document.querySelectorAll("[data-sort-date]").forEach(function (list) {
+    var rows = Array.prototype.slice.call(list.querySelectorAll("[data-date]"));
+
+    if (rows.length < 2) return;
+
+    function latest(row) {
+      return row.getAttribute("data-updated") || row.getAttribute("data-date");
+    }
+
+    rows.sort(function (a, b) {
+      return latest(b).localeCompare(latest(a));
+    });
+
+    rows.forEach(function (row, index) {
+      list.appendChild(row);
+
+      var updated = row.getAttribute("data-updated");
+      var indexLabel = row.querySelector(".note-index");
+      if (indexLabel) {
+        indexLabel.textContent = String(index + 1).padStart(2, "0");
+      }
+      if (!updated) return;
+
+      var dateLabel = row.querySelector(".archive-date") || row.querySelector(".note-side > span:nth-of-type(2)");
+      if (dateLabel && !dateLabel.querySelector(".date-updated")) {
+        dateLabel.textContent = updated;
+        var badge = document.createElement("span");
+        badge.className = "date-updated";
+        badge.textContent = "更新";
+        dateLabel.appendChild(badge);
+      }
+    });
+  });
+
   // 滚动进入
   var revealItems = document.querySelectorAll(".reveal");
 

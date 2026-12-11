@@ -1973,6 +1973,19 @@ body.menu-open .menu-toggle span::after {
   white-space: nowrap;
 }
 
+.date-updated {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 5px 2px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-family: var(--sans);
+  font-size: 9px;
+  letter-spacing: 0.06em;
+  color: var(--salmon);
+  vertical-align: 1px;
+}
+
 .archive-main h2,
 .archive-main h3 {
   font-family: var(--serif);
