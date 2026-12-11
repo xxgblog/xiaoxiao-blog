@@ -5,49 +5,147 @@
     <link>https://xxdblog.com/</link>
     <description>阅读、生活与创造。一座慢慢生长的数字花园。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 08 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0800</lastBuildDate>
     <atom:link href="https://xxdblog.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>南大本硕卤面君：利他，最终还是利己！</title>
-      <link>https://xxdblog.com/posts/wsv1mi.html</link>
-      <guid>https://xxdblog.com/posts/wsv1mi.html</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0800</pubDate>
-      <description>2022 年 1 月 12 日星期三20点，小小邀请@mention老师做了一次职场发展方面的分享《「Talk07」阿里P8林外：阿里这6年，我是如何从职场小白到总监的？》，1 月 13 日…</description>
-    </item>
-    <item>
       <title>一个独立顾问的咨询手记：创业7年，我是这样解构职业的</title>
-      <link>https://xxdblog.com/posts/consultant-7-years.html</link>
-      <guid>https://xxdblog.com/posts/consultant-7-years.html</guid>
+      <link>https://xxdblog.com/posts/consultant-7-years</link>
+      <guid>https://xxdblog.com/posts/consultant-7-years</guid>
       <pubDate>Wed, 23 Sep 2026 00:00:00 +0800</pubDate>
-      <description>什么在驱动你成功？你能带走什么？——决定职业“天花板”和“长期价值”的关键</description>
+      <description>什么在驱动你成功？你能带走什么？——决定职业天花板与长期价值的关键。</description>
     </item>
     <item>
-      <title>公开课《美学》[中]杨宁.一刷笔记</title>
-      <link>https://xxdblog.com/posts/ndtt74zrhnbi0ctd.html</link>
-      <guid>https://xxdblog.com/posts/ndtt74zrhnbi0ctd.html</guid>
+      <title>《论摄影》</title>
+      <link>https://xxdblog.com/posts/lun-sheying</link>
+      <guid>https://xxdblog.com/posts/lun-sheying</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+      <description>苏珊·桑塔格。摄影如何把世界变成一张张可被消费的图像。</description>
+    </item>
+    <item>
+      <title>《理解一张照片》</title>
+      <link>https://xxdblog.com/posts/understanding-a-photograph</link>
+      <guid>https://xxdblog.com/posts/understanding-a-photograph</guid>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0800</pubDate>
+      <description>约翰·伯格。一张照片，是摄影师的一次决断。</description>
+    </item>
+    <item>
+      <title>如何面对必逝的生命与流动的时间？</title>
+      <link>https://xxdblog.com/posts/life-time</link>
+      <guid>https://xxdblog.com/posts/life-time</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+      <description>从摄影出发，谈谈必逝的生命与流动的时间。</description>
+    </item>
+    <item>
+      <title>AI学习计划</title>
+      <link>https://xxdblog.com/posts/meuy4tqru7gglb4q</link>
+      <guid>https://xxdblog.com/posts/meuy4tqru7gglb4q</guid>
+      <pubDate>Sun, 09 Nov 2025 00:00:00 +0800</pubDate>
+      <description>一份可执行的 AI 学习计划：输入必有输出，按 80/20 法则聚焦关键任务，附阶段路线图与弹性调整方式。</description>
+    </item>
+    <item>
+      <title>来时路已远，去向还未定：小小的一份个人使用说明书</title>
+      <link>https://xxdblog.com/posts/personal-manual</link>
+      <guid>https://xxdblog.com/posts/personal-manual</guid>
+      <pubDate>Sat, 25 Jul 2026 00:00:00 +0800</pubDate>
+      <description>我是邦帮BBSide 的创建者，自从 2016 年开始写东西开始对外笔名为小小</description>
+    </item>
+    <item>
+      <title>这浮光掠影，虽不足以致敬真实，但已是我此刻能给出的全部诚恳</title>
+      <link>https://xxdblog.com/posts/fuguang-lveying</link>
+      <guid>https://xxdblog.com/posts/fuguang-lveying</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+      <description>一次街头人像拍摄之后的自省：镜头可以靠近，人心之间却始终隔着一段海。</description>
+    </item>
+    <item>
+      <title>简历的“语言泡沫”：那些被困住的高材生</title>
+      <link>https://xxdblog.com/posts/resume-language-bubble</link>
+      <guid>https://xxdblog.com/posts/resume-language-bubble</guid>
+      <pubDate>Wed, 08 Jul 2026 00:00:00 +0800</pubDate>
+      <description>最近2 天，与一位同学（具体学历背景不便公开，总而言之，言而总之是一位非常优秀的同学，就读学校在US.News排名高居前15）合作，将ta的学术简历和留学申请期间的简历进行整合，优化成针对两个…</description>
+    </item>
+    <item>
+      <title>《波峰与波谷》</title>
+      <link>https://xxdblog.com/posts/bofeng-yubogu</link>
+      <guid>https://xxdblog.com/posts/bofeng-yubogu</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+      <description>阎步克。在制度与政治的波动里看历史。</description>
+    </item>
+    <item>
+      <title>选Offer最危险的，是以为自己在选公司（一个重新定义Offer选择的视角）</title>
+      <link>https://xxdblog.com/posts/offer-choice</link>
+      <guid>https://xxdblog.com/posts/offer-choice</guid>
+      <pubDate>Fri, 09 Jan 2026 00:00:00 +0800</pubDate>
+      <description>如图所示，这是我辅导的一个 Offer 选择案例，当时没有公开分享，是因为考虑到一些可能的风险，现在重新拿出来，权当是药引子，本意并非分析 Case 本身，而是我现在对选 Offer 这个问题…</description>
+    </item>
+    <item>
+      <title>人是不会改变的，除非……</title>
+      <link>https://xxdblog.com/posts/mrtvpp0m92dwql56</link>
+      <guid>https://xxdblog.com/posts/mrtvpp0m92dwql56</guid>
+      <pubDate>Sat, 04 Jul 2026 00:00:00 +0800</pubDate>
+      <description>图：为了彻底践行 GTD 理念下的 PARA文件管理法，特意做了个牌子提醒自己</description>
+    </item>
+    <item>
+      <title>南大本硕卤面君：利他，最终还是利己！</title>
+      <link>https://xxdblog.com/posts/wsv1mi</link>
+      <guid>https://xxdblog.com/posts/wsv1mi</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 +0800</pubDate>
+      <description>一场关于职场发展、利他与长期主义的分享。</description>
+    </item>
+    <item>
+      <title>暮色中的专车，与一位前民警的漂泊人生</title>
+      <link>https://xxdblog.com/posts/eqtsukm7is0u2yea</link>
+      <guid>https://xxdblog.com/posts/eqtsukm7is0u2yea</guid>
+      <pubDate>Sat, 18 Oct 2025 00:00:00 +0800</pubDate>
+      <description>那是初夏时节，阳光透过高楼间的缝隙洒下来，在人行道上切割出明明暗暗的格子。女儿刚满半岁，在我怀里不安分地扭动，她还不明白为什么今天爸爸妈妈的话这么少。那天，…</description>
+    </item>
+    <item>
+      <title>公开课《美学》· 杨宁一刷笔记</title>
+      <link>https://xxdblog.com/posts/ndtt74zrhnbi0ctd</link>
+      <guid>https://xxdblog.com/posts/ndtt74zrhnbi0ctd</guid>
       <pubDate>Sat, 01 Aug 2026 00:00:00 +0800</pubDate>
       <description>尼采的思想受叔本华很大，大学期间读过叔本华的《作为意志和表象的世界》，据说尼采很喜欢，一晚上读完了。</description>
     </item>
     <item>
-      <title>对认知的新认知 20260730</title>
-      <link>https://xxdblog.com/posts/gvlv7p8b25ctgei4.html</link>
-      <guid>https://xxdblog.com/posts/gvlv7p8b25ctgei4.html</guid>
+      <title>对认知的新认知</title>
+      <link>https://xxdblog.com/posts/gvlv7p8b25ctgei4</link>
+      <guid>https://xxdblog.com/posts/gvlv7p8b25ctgei4</guid>
       <pubDate>Thu, 30 Jul 2026 00:00:00 +0800</pubDate>
       <description>此前写过关于认知的一篇思考，现在可以说彻底否定了下面这个文章里的认识。</description>
     </item>
     <item>
       <title>审美，可能是AI无法“涌现”的最后一公里</title>
-      <link>https://xxdblog.com/posts/photography-taste.html</link>
-      <guid>https://xxdblog.com/posts/photography-taste.html</guid>
+      <link>https://xxdblog.com/posts/photography-taste</link>
+      <guid>https://xxdblog.com/posts/photography-taste</guid>
       <pubDate>Sun, 26 Jul 2026 00:00:00 +0800</pubDate>
       <description>AI 时代，审美和品味为什么更难被替代？从摄影出发，借电影练习观看，也练习把自己放回画面里。</description>
     </item>
     <item>
-      <title>来时路已远，去向还未定：小小的一份个人使用说明书</title>
-      <link>https://xxdblog.com/posts/personal-manual.html</link>
-      <guid>https://xxdblog.com/posts/personal-manual.html</guid>
-      <pubDate>Sat, 25 Jul 2026 00:00:00 +0800</pubDate>
-      <description>我是邦帮BBSide 的创建者，自从 2016 年开始写东西开始对外笔名为小小</description>
+      <title>我们无法苛责那些把「彩礼」当成「生育补偿」的女孩们</title>
+      <link>https://xxdblog.com/posts/caili</link>
+      <guid>https://xxdblog.com/posts/caili</guid>
+      <pubDate>Mon, 20 Jul 2026 00:00:00 +0800</pubDate>
+      <description>从彩礼与“生育补偿”谈起：生育困境不只是钱的问题，也关乎性别标签、个体差异与结构性处境。</description>
+    </item>
+    <item>
+      <title>概念认识：门第与官僚，阶层与阶级</title>
+      <link>https://xxdblog.com/posts/au29ru5s4pkrto5g</link>
+      <guid>https://xxdblog.com/posts/au29ru5s4pkrto5g</guid>
+      <pubDate>Thu, 09 Jul 2026 00:00:00 +0800</pubDate>
+      <description>读《波峰与波谷》时，对门第、官僚、阶层与阶级几个概念做的一次梳理。</description>
+    </item>
+    <item>
+      <title>一个女人、一张权力网、一部乱世史</title>
+      <link>https://xxdblog.com/posts/cxfpqsnx1os5e1a1</link>
+      <guid>https://xxdblog.com/posts/cxfpqsnx1os5e1a1</guid>
+      <pubDate>Wed, 08 Jul 2026 00:00:00 +0800</pubDate>
+      <description>这两三年里，断断续续摸了摸哲学和历史方面的书。像《邓小平时代》《天朝的崩溃》《苏格兰》《中国历代政治得失》《东晋门阀政治》《魏晋南北朝》《波峰波谷》，完全没开封的还有《中国通史》《隋唐五代史》…</description>
+    </item>
+    <item>
+      <title>我想了解的那个人，47 岁就去世了</title>
+      <link>https://xxdblog.com/posts/camus-47</link>
+      <guid>https://xxdblog.com/posts/camus-47</guid>
+      <pubDate>Wed, 01 Apr 2026 00:00:00 +0800</pubDate>
+      <description>是我读了他的《局外人》《西西弗神话》两部作品后，唯一一位想探求更多关于他本人境况的一位作家。</description>
     </item>
   </channel>
 </rss>
