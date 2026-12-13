@@ -1888,6 +1888,85 @@ body.menu-open .menu-toggle span::after {
   color: var(--plum);
 }
 
+/* 页脚微信公众号二维码 */
+
+.wechat-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.wechat-trigger {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border-bottom: 1px dashed var(--line-strong);
+  transition: color 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+
+.wechat-trigger:hover,
+.wechat-trigger:focus-visible {
+  color: var(--plum);
+  border-color: var(--plum);
+}
+
+.wechat-pop {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 12px);
+  z-index: 60;
+  width: 190px;
+  padding: 10px;
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  box-shadow: var(--shadow-md);
+  text-align: center;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translate(-50%, 6px);
+  transition: opacity 0.22s var(--ease), transform 0.22s var(--ease), visibility 0.22s;
+}
+
+.wechat-pop img {
+  width: 100%;
+  height: auto;
+}
+
+.wechat-pop-note {
+  display: block;
+  margin-top: 6px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--ink-faint);
+}
+
+.wechat-wrap:hover .wechat-pop,
+.wechat-wrap:focus-within .wechat-pop,
+.wechat-wrap.is-open .wechat-pop {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translate(-50%, 0);
+}
+
+@media (max-width: 760px) {
+  .wechat-pop {
+    left: auto;
+    right: 0;
+    transform: translateY(6px);
+  }
+
+  .wechat-wrap:hover .wechat-pop,
+  .wechat-wrap:focus-within .wechat-pop,
+  .wechat-wrap.is-open .wechat-pop {
+    transform: translateY(0);
+  }
+}
+
 /* ---------- Page header (inner pages) ---------- */
 
 .page-head {

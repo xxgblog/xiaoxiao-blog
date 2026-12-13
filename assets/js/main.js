@@ -200,3 +200,80 @@
     }
   }
 })();
+
+/* ---------- 页脚微信公众号二维码 ---------- */
+
+(function () {
+  var script = document.querySelector('script[src$="assets/js/main.js"]');
+  if (!script) return;
+  var qrSrc = script.src.replace("assets/js/main.js", "assets/img/wechat-qr.png");
+  var label = "微信公众号「小小的 Blog」";
+
+  document.querySelectorAll(".footer-bottom span").forEach(function (span) {
+    var walker = document.createTreeWalker(span, NodeFilter.SHOW_TEXT);
+    var node = walker.nextNode();
+    var target = null;
+
+    while (node) {
+      if (node.nodeValue.indexOf(label) !== -1) {
+        target = node;
+        break;
+      }
+      node = walker.nextNode();
+    }
+    if (!target) return;
+
+    var index = target.nodeValue.indexOf(label);
+    var after = target.nodeValue.slice(index + label.length);
+    target.nodeValue = target.nodeValue.slice(0, index);
+
+    var wrap = document.createElement("span");
+    wrap.className = "wechat-wrap";
+
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "wechat-trigger";
+    button.setAttribute("aria-expanded", "false");
+    button.textContent = label;
+
+    var pop = document.createElement("span");
+    pop.className = "wechat-pop";
+    pop.setAttribute("role", "tooltip");
+
+    var img = document.createElement("img");
+    img.src = qrSrc;
+    img.alt = "小小的 Blog 微信公众号二维码";
+    img.width = 170;
+    img.height = 170;
+    img.loading = "lazy";
+    img.decoding = "async";
+
+    var note = document.createElement("span");
+    note.className = "wechat-pop-note";
+    note.textContent = "微信扫码，关注「小小的 Blog」";
+
+    pop.appendChild(img);
+    pop.appendChild(note);
+    wrap.appendChild(button);
+    wrap.appendChild(pop);
+    span.appendChild(wrap);
+    if (after) span.appendChild(document.createTextNode(after));
+
+    function close() {
+      wrap.classList.remove("is-open");
+      button.setAttribute("aria-expanded", "false");
+    }
+
+    button.addEventListener("click", function (event) {
+      event.stopPropagation();
+      var open = button.getAttribute("aria-expanded") === "true";
+      wrap.classList.toggle("is-open", !open);
+      button.setAttribute("aria-expanded", open ? "false" : "true");
+    });
+
+    document.addEventListener("click", close);
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") close();
+    });
+  });
+})();
