@@ -1322,6 +1322,15 @@ body.menu-open .menu-toggle span::after {
   color: var(--ink-faint);
 }
 
+.artist-since {
+  margin-left: 4px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  color: var(--plum);
+  white-space: nowrap;
+}
+
 .artist-works {
   display: flex;
   flex-direction: column;
