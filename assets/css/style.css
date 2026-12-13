@@ -2605,35 +2605,23 @@ body.menu-open .menu-toggle span::after {
   color: var(--ink);
 }
 
-.contact-cards {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-  margin-top: 18px;
+.wechat-wrap--right .wechat-pop {
+  left: auto;
+  right: 0;
+  transform: translateY(6px);
 }
 
-.value-card {
-  padding: 22px;
-  border: 1px solid var(--line);
-  background: var(--paper-raised);
+.wechat-wrap--right:hover .wechat-pop,
+.wechat-wrap--right:focus-within .wechat-pop,
+.wechat-wrap--right.is-open .wechat-pop {
+  transform: translateY(0);
 }
 
-.value-card .mono {
-  display: block;
-  margin-bottom: 10px;
-}
-
-.value-card h3 {
-  font-family: var(--serif);
-  font-size: 18px;
-  font-weight: 400;
-  margin-bottom: 7px;
-}
-
-.value-card p {
-  font-size: 12px;
-  line-height: 1.7;
-  color: var(--ink-soft);
+@media (max-width: 760px) {
+  .wechat-wrap--right .wechat-pop {
+    left: 0;
+    right: auto;
+  }
 }
 
 .about-quote {
@@ -3146,8 +3134,7 @@ body.menu-open .menu-toggle span::after {
     font-size: 10px;
   }
 
-  .about-values,
-  .contact-cards {
+  .about-values {
     grid-template-columns: 1fr;
   }
 

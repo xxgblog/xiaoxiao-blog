@@ -209,6 +209,30 @@
   var qrSrc = script.src.replace("assets/js/main.js", "assets/img/wechat-qr.png");
   var label = "微信公众号「小小的 Blog」";
 
+  function bindWechat(wrap) {
+    var trigger = wrap.querySelector(".wechat-trigger");
+    if (!trigger) return;
+
+    function close() {
+      wrap.classList.remove("is-open");
+      trigger.setAttribute("aria-expanded", "false");
+    }
+
+    trigger.addEventListener("click", function (event) {
+      event.stopPropagation();
+      var open = trigger.getAttribute("aria-expanded") === "true";
+      wrap.classList.toggle("is-open", !open);
+      trigger.setAttribute("aria-expanded", open ? "false" : "true");
+    });
+
+    document.addEventListener("click", close);
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") close();
+    });
+  }
+
+  document.querySelectorAll(".wechat-wrap").forEach(bindWechat);
+
   document.querySelectorAll(".footer-bottom span").forEach(function (span) {
     var walker = document.createTreeWalker(span, NodeFilter.SHOW_TEXT);
     var node = walker.nextNode();
@@ -259,21 +283,6 @@
     span.appendChild(wrap);
     if (after) span.appendChild(document.createTextNode(after));
 
-    function close() {
-      wrap.classList.remove("is-open");
-      button.setAttribute("aria-expanded", "false");
-    }
-
-    button.addEventListener("click", function (event) {
-      event.stopPropagation();
-      var open = button.getAttribute("aria-expanded") === "true";
-      wrap.classList.toggle("is-open", !open);
-      button.setAttribute("aria-expanded", open ? "false" : "true");
-    });
-
-    document.addEventListener("click", close);
-    document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape") close();
-    });
+    bindWechat(wrap);
   });
 })();
