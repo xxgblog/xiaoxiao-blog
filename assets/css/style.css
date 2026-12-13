@@ -2567,15 +2567,54 @@ body.menu-open .menu-toggle span::after {
 
 .about-values {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
   margin-top: 28px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+
+.value-item {
+  padding: 26px 24px 30px;
+  background: var(--paper-raised);
+}
+
+.value-item h3 {
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.value-item p,
+.value-list li {
+  font-size: 13px;
+  line-height: 1.85;
+  color: var(--ink-soft);
+}
+
+.value-list {
+  display: grid;
+  gap: 8px;
+}
+
+.value-list em {
+  font-style: normal;
+  color: var(--ink);
+}
+
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 18px;
 }
 
 .value-card {
   padding: 22px;
   border: 1px solid var(--line);
-  border-radius: var(--radius);
   background: var(--paper-raised);
 }
 
@@ -2586,7 +2625,7 @@ body.menu-open .menu-toggle span::after {
 
 .value-card h3 {
   font-family: var(--serif);
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 400;
   margin-bottom: 7px;
 }
@@ -2606,15 +2645,6 @@ body.menu-open .menu-toggle span::after {
   font-size: clamp(19px, 2.4vw, 25px);
   line-height: 1.7;
   color: var(--ink);
-}
-
-.about-quote cite {
-  display: block;
-  margin-top: 12px;
-  font-family: var(--mono);
-  font-size: 10px;
-  font-style: normal;
-  color: var(--ink-faint);
 }
 
 /* ---------- Article ---------- */
@@ -3116,7 +3146,8 @@ body.menu-open .menu-toggle span::after {
     font-size: 10px;
   }
 
-  .about-values {
+  .about-values,
+  .contact-cards {
     grid-template-columns: 1fr;
   }
 
