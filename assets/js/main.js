@@ -309,7 +309,7 @@
   trigger.className = "share-trigger";
   trigger.setAttribute("aria-expanded", "false");
   trigger.setAttribute("aria-controls", "share-panel");
-  trigger.innerHTML = '分享<span class="share-trigger-arrow" aria-hidden="true">↗</span>';
+  trigger.innerHTML = '分享<span class="share-trigger-arrow" aria-hidden="true">↗︎</span>';
 
   var panel = document.createElement("div");
   panel.className = "share-panel";

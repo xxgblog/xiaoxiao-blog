@@ -3047,6 +3047,7 @@ body.menu-open .menu-toggle span::after {
   font-family: var(--sans);
   font-size: 11px;
   color: var(--ink-faint);
+  font-variant-emoji: text;
 }
 
 .share-panel {
