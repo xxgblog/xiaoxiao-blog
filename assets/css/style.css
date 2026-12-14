@@ -3001,11 +3001,22 @@ body.menu-open .menu-toggle span::after {
   }
 }
 
+.article-foot-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+}
+
+.article-foot-top .source {
+  flex: 1 1 auto;
+}
+
 .article-share {
   position: relative;
-  margin-top: 26px;
-  padding-top: 20px;
-  border-top: 1px solid var(--line);
+  flex: none;
+  margin-left: auto;
 }
 
 .share-trigger {
@@ -3042,7 +3053,7 @@ body.menu-open .menu-toggle span::after {
   display: none;
   position: absolute;
   top: calc(100% + 10px);
-  left: 0;
+  right: 0;
   z-index: 30;
   width: 332px;
   max-width: calc(100vw - 40px);
@@ -3111,6 +3122,23 @@ body.menu-open .menu-toggle span::after {
 .share-link:focus-visible {
   color: var(--plum);
   border-bottom-color: var(--plum);
+}
+
+@media (max-width: 760px) {
+  .article-foot-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .article-share {
+    margin-left: 0;
+  }
+
+  .share-panel {
+    left: 0;
+    right: auto;
+  }
 }
 
 

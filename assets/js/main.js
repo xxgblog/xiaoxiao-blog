@@ -368,11 +368,22 @@
   wrap.appendChild(trigger);
   wrap.appendChild(panel);
 
-  var nav = host.querySelector(".article-nav");
-  if (nav) {
-    host.insertBefore(wrap, nav);
+  // 与「本文首发于…」放在同一行，桌面端按钮靠右
+  var top = document.createElement("div");
+  top.className = "article-foot-top";
+
+  var source = host.querySelector(".source");
+  if (source) {
+    host.insertBefore(top, source);
+    top.appendChild(source);
+    top.appendChild(wrap);
   } else {
-    host.appendChild(wrap);
+    var nav = host.querySelector(".article-nav");
+    if (nav) {
+      host.insertBefore(wrap, nav);
+    } else {
+      host.appendChild(wrap);
+    }
   }
 
   var qrReady = false;
