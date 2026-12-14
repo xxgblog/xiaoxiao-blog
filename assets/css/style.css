@@ -529,7 +529,7 @@ ol {
 }
 
 .megamenu p {
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.5;
   color: var(--ink-faint);
 }
@@ -671,7 +671,7 @@ body.menu-open .menu-toggle span::after {
 
 .garden-callout h2 {
   font-family: var(--serif);
-  font-size: clamp(26px, 3.4vw, 38px);
+  font-size: clamp(26px, 3vw, 34px);
   font-weight: 400;
   line-height: 1.2;
   letter-spacing: -0.02em;
@@ -921,7 +921,7 @@ body.menu-open .menu-toggle span::after {
 
 .note-sub {
   margin-top: 3px;
-  font-size: 12px;
+  font-size: 13px;
   color: var(--ink-faint);
 }
 
@@ -1083,7 +1083,7 @@ body.menu-open .menu-toggle span::after {
 
 .photo-tile--text p {
   margin-top: 6px;
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.6;
   color: var(--ink-soft);
 }
@@ -1223,7 +1223,7 @@ body.menu-open .menu-toggle span::after {
   max-width: 660px;
   margin-top: 8px;
   font-family: var(--serif);
-  font-size: 16px;
+  font-size: 15px;
   line-height: 1.8;
   color: var(--ink-soft);
 }
@@ -1268,7 +1268,7 @@ body.menu-open .menu-toggle span::after {
 }
 
 .artist-work {
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.5;
   color: var(--ink-faint);
 }
@@ -1318,7 +1318,7 @@ body.menu-open .menu-toggle span::after {
 
 .artist-genre {
   margin-top: 2px;
-  font-size: 12px;
+  font-size: 13px;
   color: var(--ink-faint);
 }
 
@@ -1385,7 +1385,7 @@ body.menu-open .menu-toggle span::after {
 }
 
 .profile-role {
-  font-size: 12px;
+  font-size: 13px;
   color: var(--ink-faint);
 }
 
@@ -1429,7 +1429,7 @@ body.menu-open .menu-toggle span::after {
   align-items: center;
   gap: 7px;
   font-family: var(--mono);
-  font-size: 10.5px;
+  font-size: 11px;
   letter-spacing: 0.04em;
   color: var(--ink-faint);
 }
@@ -1629,21 +1629,21 @@ body.menu-open .menu-toggle span::after {
 
 .genre-row p {
   max-width: 760px;
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.85;
   color: var(--ink-soft);
 }
 
 .genre-meta {
   margin-top: 10px;
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.8;
   color: var(--ink-faint);
 }
 
 .genre-entry {
   margin-top: 2px;
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.8;
   color: var(--ink-soft);
 }
@@ -1652,7 +1652,7 @@ body.menu-open .menu-toggle span::after {
   margin-top: 26px;
   padding-left: 16px;
   border-left: 2px solid var(--gold);
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.9;
   color: var(--ink-soft);
 }
@@ -1858,7 +1858,7 @@ body.menu-open .menu-toggle span::after {
 }
 
 .footer-links a {
-  font-size: 12px;
+  font-size: 13px;
   color: var(--ink-soft);
   transition: color 0.2s var(--ease);
 }
@@ -2068,7 +2068,7 @@ body.menu-open .menu-toggle span::after {
   border: 1px solid currentColor;
   border-radius: 999px;
   font-family: var(--sans);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.06em;
   color: var(--salmon);
   vertical-align: 1px;
@@ -2085,7 +2085,7 @@ body.menu-open .menu-toggle span::after {
 .archive-main p {
   max-width: 720px;
   margin-top: 4px;
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.65;
   color: var(--ink-faint);
 }
@@ -2168,7 +2168,7 @@ body.menu-open .menu-toggle span::after {
 }
 
 .reading-aside p {
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.8;
   color: var(--ink-soft);
 }
@@ -2182,7 +2182,7 @@ body.menu-open .menu-toggle span::after {
   display: block;
   padding: 9px 0;
   border-bottom: 1px solid var(--line);
-  font-size: 12px;
+  font-size: 13px;
   color: var(--ink-soft);
 }
 
@@ -2362,7 +2362,7 @@ body.menu-open .menu-toggle span::after {
 
 .project-detail h2 {
   font-family: var(--serif);
-  font-size: clamp(26px, 3.4vw, 38px);
+  font-size: clamp(26px, 3vw, 34px);
   font-weight: 400;
   line-height: 1.2;
 }
@@ -2378,7 +2378,7 @@ body.menu-open .menu-toggle span::after {
   max-width: 720px;
   margin-top: 14px;
   font-family: var(--serif);
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.9;
   color: var(--ink-soft);
 }
@@ -2455,7 +2455,7 @@ body.menu-open .menu-toggle span::after {
 
 .contact-box h2 {
   font-family: var(--serif);
-  font-size: clamp(24px, 3vw, 32px);
+  font-size: clamp(26px, 3vw, 34px);
   font-weight: 400;
   line-height: 1.3;
 }
@@ -2527,7 +2527,7 @@ body.menu-open .menu-toggle span::after {
   display: grid;
   grid-template-columns: 72px minmax(0, 1fr);
   gap: 9px 12px;
-  font-size: 12px;
+  font-size: 13px;
 }
 
 .about-card dt {
@@ -2706,8 +2706,8 @@ body.menu-open .menu-toggle span::after {
   padding: 4px 0 4px 22px;
   border-left: 2px solid var(--plum);
   font-family: var(--serif);
-  font-size: 18px;
-  line-height: 1.85;
+  font-size: clamp(17px, 1.8vw, 19px);
+  line-height: 1.9;
   color: var(--ink-soft);
 }
 
@@ -2731,8 +2731,8 @@ body.menu-open .menu-toggle span::after {
 .article-body ol {
   margin: 0 0 1.35em 1.2em;
   font-family: var(--serif);
-  font-size: 18px;
-  line-height: 1.9;
+  font-size: clamp(17px, 1.8vw, 19px);
+  line-height: 1.95;
 }
 
 .article-body ul { list-style: disc; }
@@ -2767,10 +2767,10 @@ body.menu-open .menu-toggle span::after {
 }
 
 .article-body figcaption {
-  margin-top: 8px;
-  font-family: var(--mono);
-  font-size: 10px;
-  line-height: 1.6;
+  margin-top: 10px;
+  font-family: var(--sans);
+  font-size: 12px;
+  line-height: 1.65;
   color: var(--ink-faint);
   text-align: center;
 }
@@ -2793,8 +2793,8 @@ body.menu-open .menu-toggle span::after {
   border-collapse: collapse;
   table-layout: auto;
   font-family: var(--sans);
-  font-size: 13px;
-  line-height: 1.65;
+  font-size: 14px;
+  line-height: 1.7;
 }
 
 .article-body th,
@@ -2808,7 +2808,7 @@ body.menu-open .menu-toggle span::after {
 
 .article-body th {
   background: var(--paper-tint);
-  font-weight: 600;
+  font-weight: 500;
 }
 
 
@@ -2842,7 +2842,7 @@ body.menu-open .menu-toggle span::after {
   border-radius: var(--radius);
   background: var(--paper-tint);
   font-family: var(--mono);
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.7;
 }
 
@@ -2910,7 +2910,7 @@ body.menu-open .menu-toggle span::after {
 }
 
 .article-foot .source {
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.75;
   color: var(--ink-faint);
 }
@@ -2961,7 +2961,7 @@ body.menu-open .menu-toggle span::after {
 
 .article-toc .toc-item--h3 a {
   padding-left: 24px;
-  font-size: 11.5px;
+  font-size: 11px;
   color: var(--ink-faint);
 }
 
@@ -2991,7 +2991,7 @@ body.menu-open .menu-toggle span::after {
 
 .article-nav a {
   max-width: 48%;
-  font-size: 12px;
+  font-size: 13px;
   color: var(--ink-soft);
 }
 
@@ -3003,7 +3003,7 @@ body.menu-open .menu-toggle span::after {
   display: block;
   margin-bottom: 4px;
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 10px;
   color: var(--ink-faint);
 }
 
