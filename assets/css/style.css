@@ -77,7 +77,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--sans);
+  font-family: var(--serif);
   font-size: 17px;
   line-height: 1.75;
   font-weight: 400;
@@ -173,7 +173,7 @@ ol {
   padding: 2px 8px 3px;
   border: 1px solid currentColor;
   border-radius: 999px;
-  font-family: var(--sans);
+  font-family: var(--serif);
   font-size: 10px;
   letter-spacing: 0.08em;
   color: var(--plum);
@@ -1543,7 +1543,7 @@ body.menu-open .menu-toggle span::after {
   padding: 1px 5px;
   border-radius: 0;
   background: var(--paper);
-  font-family: var(--sans);
+  font-family: var(--serif);
   font-size: 11px;
   font-weight: 500;
   line-height: 1.3;
@@ -2069,7 +2069,7 @@ body.menu-open .menu-toggle span::after {
   padding: 1px 5px 2px;
   border: 1px solid currentColor;
   border-radius: 999px;
-  font-family: var(--sans);
+  font-family: var(--serif);
   font-size: 10px;
   letter-spacing: 0.06em;
   color: var(--salmon);
@@ -2772,7 +2772,7 @@ body.menu-open .menu-toggle span::after {
 
 .article-body figcaption {
   margin-top: 10px;
-  font-family: var(--sans);
+  font-family: var(--serif);
   font-size: 12px;
   line-height: 1.65;
   color: var(--ink-faint);
@@ -2796,7 +2796,7 @@ body.menu-open .menu-toggle span::after {
   margin: 2em 0;
   border-collapse: collapse;
   table-layout: auto;
-  font-family: var(--sans);
+  font-family: var(--serif);
   font-size: 14px;
   line-height: 1.7;
 }
@@ -2878,13 +2878,13 @@ body.menu-open .menu-toggle span::after {
   padding: 1px 7px;
   border-radius: 0;
   background: var(--paper-tint);
-  font-family: var(--sans);
+  font-family: var(--serif);
   font-size: 12px;
   color: var(--ink-soft);
 }
 
 .article-body .yuque-check {
-  font-family: var(--sans);
+  font-family: var(--serif);
   color: var(--sea);
 }
 
@@ -2895,7 +2895,7 @@ body.menu-open .menu-toggle span::after {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--paper-raised);
-  font-family: var(--sans);
+  font-family: var(--serif);
   font-size: 13px;
   line-height: 1.6;
   color: var(--ink-soft);

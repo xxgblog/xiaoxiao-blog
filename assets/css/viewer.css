@@ -108,7 +108,7 @@ body.viewer {
 .viewer-figure figcaption {
   min-height: 16px;
   margin-top: 18px;
-  font-family: var(--sans);
+  font-family: var(--serif);
   font-size: 12px;
   line-height: 1.65;
   letter-spacing: 0.02em;
