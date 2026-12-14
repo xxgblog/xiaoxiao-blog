@@ -433,8 +433,8 @@ ol {
   background: none;
   border: 0;
   cursor: pointer;
-  font-family: var(--sans);
-  font-size: 13px;
+  font-family: var(--serif);
+  font-size: 14px;
   letter-spacing: 0.02em;
   color: var(--ink-soft);
   transition: color 0.2s var(--ease);
@@ -1858,8 +1858,8 @@ body.menu-open .menu-toggle span::after {
 }
 
 .footer-links a {
-  font-family: var(--sans);
-  font-size: 13px;
+  font-family: var(--serif);
+  font-size: 14px;
   letter-spacing: 0.02em;
   color: var(--ink-soft);
   transition: color 0.2s var(--ease);
@@ -3012,8 +3012,8 @@ body.menu-open .menu-toggle span::after {
 
 .article-nav a {
   max-width: 48%;
-  font-family: var(--sans);
-  font-size: 13px;
+  font-family: var(--serif);
+  font-size: 14px;
   letter-spacing: 0.02em;
   color: var(--ink-soft);
 }
