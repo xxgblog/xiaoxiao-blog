@@ -1838,13 +1838,13 @@ body.menu-open .menu-toggle span::after {
 }
 
 .footer-brand .logo {
-  font-size: 20px;
+  font-size: 22px;
 }
 
 .footer-brand p {
   margin-top: 12px;
   font-family: var(--serif);
-  font-size: 14px;
+  font-size: 13px;
   line-height: 1.8;
   color: var(--ink-soft);
 }
@@ -1858,7 +1858,9 @@ body.menu-open .menu-toggle span::after {
 }
 
 .footer-links a {
+  font-family: var(--sans);
   font-size: 13px;
+  letter-spacing: 0.02em;
   color: var(--ink-soft);
   transition: color 0.2s var(--ease);
 }
@@ -3009,7 +3011,9 @@ body.menu-open .menu-toggle span::after {
 
 .article-nav a {
   max-width: 48%;
+  font-family: var(--sans);
   font-size: 13px;
+  letter-spacing: 0.02em;
   color: var(--ink-soft);
 }
 
