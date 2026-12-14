@@ -286,3 +286,145 @@
     bindWechat(wrap);
   });
 })();
+
+/* ---------- 文章底部分享 ---------- */
+
+(function () {
+  var host = document.querySelector(".article-foot");
+  if (!host) return;
+
+  var head = document.querySelector(".article-head h1");
+  var title = head ? head.textContent.trim() : document.title;
+  var url = window.location.origin + window.location.pathname;
+  var inWeChat = /MicroMessenger/i.test(navigator.userAgent);
+
+  var share = document.createElement("div");
+  share.className = "article-share";
+
+  var label = document.createElement("span");
+  label.className = "share-label";
+  label.textContent = "分享";
+
+  var actions = document.createElement("div");
+  actions.className = "share-actions";
+
+  function makeButton(text, action) {
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "share-btn";
+    button.textContent = text;
+    button.setAttribute("data-share", action);
+    return button;
+  }
+
+  var wechatBtn = makeButton("微信", "wechat");
+  var momentsBtn = makeButton("朋友圈", "moments");
+  var copyBtn = makeButton("复制链接", "copy");
+
+  var weibo = document.createElement("a");
+  weibo.className = "share-btn";
+  weibo.href =
+    "https://service.weibo.com/share/share.php?url=" +
+    encodeURIComponent(url) +
+    "&title=" +
+    encodeURIComponent(title);
+  weibo.target = "_blank";
+  weibo.rel = "noopener";
+  weibo.textContent = "微博";
+
+  actions.appendChild(wechatBtn);
+  actions.appendChild(momentsBtn);
+  actions.appendChild(weibo);
+  actions.appendChild(copyBtn);
+
+  var moreBtn = null;
+  if (navigator.share) {
+    moreBtn = makeButton("更多", "native");
+    actions.appendChild(moreBtn);
+  }
+
+  var pop = document.createElement("p");
+  pop.className = "share-pop";
+  pop.setAttribute("role", "tooltip");
+
+  share.appendChild(label);
+  share.appendChild(actions);
+  share.appendChild(pop);
+
+  var nav = host.querySelector(".article-nav");
+  if (nav) {
+    host.insertBefore(share, nav);
+  } else {
+    host.appendChild(share);
+  }
+
+  function closePop() {
+    share.classList.remove("is-pop-open");
+  }
+
+  function openPop(text) {
+    pop.textContent = text;
+    share.classList.add("is-pop-open");
+  }
+
+  wechatBtn.addEventListener("click", function () {
+    openPop(inWeChat ? "点右上角「···」→ 分享给朋友" : "复制链接，粘贴到微信发给好友或群聊");
+  });
+
+  momentsBtn.addEventListener("click", function () {
+    openPop(inWeChat ? "点右上角「···」→ 分享到朋友圈" : "朋友圈请在手机微信中打开本页后分享");
+  });
+
+  function flashDone() {
+    copyBtn.textContent = "已复制";
+    copyBtn.classList.add("is-done");
+    window.setTimeout(function () {
+      copyBtn.textContent = "复制链接";
+      copyBtn.classList.remove("is-done");
+    }, 1800);
+  }
+
+  copyBtn.addEventListener("click", function () {
+    closePop();
+
+    function fallbackCopy() {
+      var field = document.createElement("textarea");
+      field.value = url;
+      field.setAttribute("readonly", "");
+      field.style.position = "fixed";
+      field.style.opacity = "0";
+      document.body.appendChild(field);
+      field.select();
+      try {
+        document.execCommand("copy");
+      } catch (error) {
+        /* 忽略不支持的情况 */
+      }
+      document.body.removeChild(field);
+      flashDone();
+    }
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(flashDone, fallbackCopy);
+    } else {
+      fallbackCopy();
+    }
+  });
+
+  if (moreBtn) {
+    moreBtn.addEventListener("click", function () {
+      closePop();
+      navigator.share({ title: title, url: url })["catch"](function () {});
+    });
+  }
+
+  document.addEventListener("click", function (event) {
+    if (share.classList.contains("is-pop-open") && !share.contains(event.target)) {
+      closePop();
+    }
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") closePop();
+  });
+})();
