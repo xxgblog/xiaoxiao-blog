@@ -2592,7 +2592,8 @@ body.menu-open .menu-toggle span::after {
 
 .value-item p,
 .value-list li {
-  font-size: 13px;
+  font-family: var(--serif);
+  font-size: 15px;
   line-height: 1.85;
   color: var(--ink-soft);
 }
