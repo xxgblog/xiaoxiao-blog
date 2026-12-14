@@ -287,6 +287,7 @@
   });
 })();
 
+
 /* ---------- 文章底部分享 ---------- */
 
 (function () {
@@ -297,32 +298,43 @@
   var title = head ? head.textContent.trim() : document.title;
   var url = window.location.origin + window.location.pathname;
   var inWeChat = /MicroMessenger/i.test(navigator.userAgent);
+  var script = document.querySelector('script[src$="assets/js/main.js"]');
+  var base = script ? script.src.replace(/assets\/js\/main\.js.*$/, "assets/js/") : "";
 
-  var share = document.createElement("div");
-  share.className = "article-share";
+  var wrap = document.createElement("div");
+  wrap.className = "article-share";
 
-  var label = document.createElement("span");
-  label.className = "share-label";
-  label.textContent = "分享";
+  var trigger = document.createElement("button");
+  trigger.type = "button";
+  trigger.className = "share-trigger";
+  trigger.setAttribute("aria-expanded", "false");
+  trigger.setAttribute("aria-controls", "share-panel");
+  trigger.innerHTML = '分享<span class="share-trigger-arrow" aria-hidden="true">↗</span>';
 
-  var actions = document.createElement("div");
-  actions.className = "share-actions";
+  var panel = document.createElement("div");
+  panel.className = "share-panel";
+  panel.id = "share-panel";
 
-  function makeButton(text, action) {
-    var button = document.createElement("button");
-    button.type = "button";
-    button.className = "share-btn";
-    button.textContent = text;
-    button.setAttribute("data-share", action);
-    return button;
-  }
+  var qrWrap = document.createElement("div");
+  qrWrap.className = "share-qr";
 
-  var wechatBtn = makeButton("微信", "wechat");
-  var momentsBtn = makeButton("朋友圈", "moments");
-  var copyBtn = makeButton("复制链接", "copy");
+  var qrBox = document.createElement("div");
+  qrBox.className = "share-qr-code";
+
+  var qrNote = document.createElement("p");
+  qrNote.className = "share-qr-note";
+  qrNote.textContent = inWeChat
+    ? "长按识别二维码，或在右上角「···」里转发给朋友、分享到朋友圈。"
+    : "微信扫一扫打开本页，再点右上角「···」转发给朋友或分享到朋友圈。";
+
+  qrWrap.appendChild(qrBox);
+  qrWrap.appendChild(qrNote);
+
+  var links = document.createElement("div");
+  links.className = "share-links";
 
   var weibo = document.createElement("a");
-  weibo.className = "share-btn";
+  weibo.className = "share-link";
   weibo.href =
     "https://service.weibo.com/share/share.php?url=" +
     encodeURIComponent(url) +
@@ -330,64 +342,127 @@
     encodeURIComponent(title);
   weibo.target = "_blank";
   weibo.rel = "noopener";
-  weibo.textContent = "微博";
+  weibo.textContent = "分享到微博";
 
-  actions.appendChild(wechatBtn);
-  actions.appendChild(momentsBtn);
-  actions.appendChild(weibo);
-  actions.appendChild(copyBtn);
+  var copyBtn = document.createElement("button");
+  copyBtn.type = "button";
+  copyBtn.className = "share-link";
+  copyBtn.textContent = "复制链接";
 
-  var moreBtn = null;
+  links.appendChild(weibo);
+  links.appendChild(copyBtn);
+
   if (navigator.share) {
-    moreBtn = makeButton("更多", "native");
-    actions.appendChild(moreBtn);
+    var moreBtn = document.createElement("button");
+    moreBtn.type = "button";
+    moreBtn.className = "share-link";
+    moreBtn.textContent = "系统分享";
+    moreBtn.addEventListener("click", function () {
+      navigator.share({ title: title, url: url })["catch"](function () {});
+    });
+    links.appendChild(moreBtn);
   }
 
-  var pop = document.createElement("p");
-  pop.className = "share-pop";
-  pop.setAttribute("role", "tooltip");
-
-  share.appendChild(label);
-  share.appendChild(actions);
-  share.appendChild(pop);
+  panel.appendChild(qrWrap);
+  panel.appendChild(links);
+  wrap.appendChild(trigger);
+  wrap.appendChild(panel);
 
   var nav = host.querySelector(".article-nav");
   if (nav) {
-    host.insertBefore(share, nav);
+    host.insertBefore(wrap, nav);
   } else {
-    host.appendChild(share);
+    host.appendChild(wrap);
   }
 
-  function closePop() {
-    share.classList.remove("is-pop-open");
+  var qrReady = false;
+
+  function buildQr() {
+    if (qrReady || typeof window.qrcode !== "function") return;
+    try {
+      var code = window.qrcode(0, "M");
+      code.addData(url);
+      code.make();
+      qrBox.innerHTML = code.createSvgTag({ cellSize: 4, margin: 2, scalable: true });
+      qrReady = true;
+    } catch (error) {
+      qrNote.textContent = "复制链接后在微信中打开，即可转发或分享到朋友圈。";
+    }
   }
 
-  function openPop(text) {
-    pop.textContent = text;
-    share.classList.add("is-pop-open");
+  function loadQrLib(callback) {
+    if (typeof window.qrcode === "function") {
+      callback();
+      return;
+    }
+    var el = document.createElement("script");
+    el.src = base + "vendor/qrcode.min.js";
+    el.onload = callback;
+    el.onerror = callback;
+    document.head.appendChild(el);
   }
 
-  wechatBtn.addEventListener("click", function () {
-    openPop(inWeChat ? "点右上角「···」→ 分享给朋友" : "复制链接，粘贴到微信发给好友或群聊");
+  var pinned = false;
+  var timer = null;
+
+  function open() {
+    window.clearTimeout(timer);
+    wrap.classList.add("is-open");
+    trigger.setAttribute("aria-expanded", "true");
+    loadQrLib(buildQr);
+  }
+
+  function close() {
+    pinned = false;
+    wrap.classList.remove("is-open");
+    trigger.setAttribute("aria-expanded", "false");
+  }
+
+  function hoverable() {
+    return window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  }
+
+  trigger.addEventListener("click", function (event) {
+    event.stopPropagation();
+
+    if (pinned) {
+      close();
+      return;
+    }
+
+    pinned = true;
+    open();
   });
 
-  momentsBtn.addEventListener("click", function () {
-    openPop(inWeChat ? "点右上角「···」→ 分享到朋友圈" : "朋友圈请在手机微信中打开本页后分享");
+  wrap.addEventListener("mouseenter", function () {
+    if (hoverable()) open();
   });
 
-  function flashDone() {
-    copyBtn.textContent = "已复制";
-    copyBtn.classList.add("is-done");
-    window.setTimeout(function () {
-      copyBtn.textContent = "复制链接";
-      copyBtn.classList.remove("is-done");
-    }, 1800);
-  }
+  wrap.addEventListener("mouseleave", function () {
+    if (!hoverable() || pinned) return;
+    timer = window.setTimeout(function () {
+      wrap.classList.remove("is-open");
+      trigger.setAttribute("aria-expanded", "false");
+    }, 180);
+  });
+
+  document.addEventListener("click", function (event) {
+    if (wrap.classList.contains("is-open") && !wrap.contains(event.target)) close();
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") close();
+  });
 
   copyBtn.addEventListener("click", function () {
-    closePop();
+    function done() {
+      copyBtn.textContent = "已复制";
+      window.setTimeout(function () {
+        copyBtn.textContent = "复制链接";
+      }, 1800);
+    }
 
-    function fallbackCopy() {
+    function fallback() {
       var field = document.createElement("textarea");
       field.value = url;
       field.setAttribute("readonly", "");
@@ -401,30 +476,13 @@
         /* 忽略不支持的情况 */
       }
       document.body.removeChild(field);
-      flashDone();
+      done();
     }
 
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(url).then(flashDone, fallbackCopy);
+      navigator.clipboard.writeText(url).then(done, fallback);
     } else {
-      fallbackCopy();
+      fallback();
     }
-  });
-
-  if (moreBtn) {
-    moreBtn.addEventListener("click", function () {
-      closePop();
-      navigator.share({ title: title, url: url })["catch"](function () {});
-    });
-  }
-
-  document.addEventListener("click", function (event) {
-    if (share.classList.contains("is-pop-open") && !share.contains(event.target)) {
-      closePop();
-    }
-  });
-
-  document.addEventListener("keydown", function (event) {
-    if (event.key === "Escape") closePop();
   });
 })();
