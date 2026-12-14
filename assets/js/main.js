@@ -344,12 +344,24 @@
   weibo.rel = "noopener";
   weibo.textContent = "分享到微博";
 
+  var douban = document.createElement("a");
+  douban.className = "share-link";
+  douban.href =
+    "https://www.douban.com/recommend/?url=" +
+    encodeURIComponent(url) +
+    "&title=" +
+    encodeURIComponent(title);
+  douban.target = "_blank";
+  douban.rel = "noopener";
+  douban.textContent = "分享到豆瓣";
+
   var copyBtn = document.createElement("button");
   copyBtn.type = "button";
   copyBtn.className = "share-link";
   copyBtn.textContent = "复制链接";
 
   links.appendChild(weibo);
+  links.appendChild(douban);
   links.appendChild(copyBtn);
 
   if (navigator.share) {
