@@ -1896,10 +1896,40 @@ body.menu-open .menu-toggle span::after {
   height: 27px;
 }
 
+/* 各平台图标的实际可视面积不同，逐项微调以对齐视觉高度 */
+.footer-icon--douban svg {
+  width: 28px;
+  height: 28px;
+}
+
+.footer-icon--linkedin svg {
+  width: 29px;
+  height: 29px;
+}
+
+.footer-icon--github svg {
+  width: 23px;
+  height: 23px;
+}
+
+.footer-icon--wechat svg {
+  width: 31px;
+  height: 31px;
+}
+
+.footer-icon--mail svg {
+  width: 33px;
+  height: 33px;
+}
+
+.footer-icon--yuque {
+  color: var(--ink);
+}
+
 .footer-icon-mask {
   display: block;
-  width: 27px;
-  height: 27px;
+  width: 22px;
+  height: 22px;
   background-color: currentColor;
   -webkit-mask-repeat: no-repeat;
   -webkit-mask-position: center;
