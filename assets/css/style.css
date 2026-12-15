@@ -403,7 +403,7 @@ ol {
   align-items: center;
   gap: 9px;
   font-family: var(--serif);
-  font-size: 22px;
+  font-size: 24px;
   letter-spacing: -0.02em;
   line-height: 1;
 }
@@ -434,7 +434,7 @@ ol {
   border: 0;
   cursor: pointer;
   font-family: var(--serif);
-  font-size: 14px;
+  font-size: 16px;
   letter-spacing: 0.02em;
   color: var(--ink-soft);
   transition: color 0.2s var(--ease);
