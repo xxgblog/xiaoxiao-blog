@@ -1957,8 +1957,8 @@ body.menu-open .menu-toggle span::after {
 .footer-col {
   display: flex;
   flex-direction: column;
-  gap: 11px;
-  min-width: 64px;
+  gap: 14px;
+  min-width: 72px;
 }
 
 .footer-col a,
@@ -1968,7 +1968,8 @@ body.menu-open .menu-toggle span::after {
   background: none;
   text-align: left;
   font-family: var(--serif);
-  font-size: 13px;
+  font-size: 16px;
+  line-height: 1.5;
   letter-spacing: 0.02em;
   color: var(--ink-soft);
   cursor: pointer;
