@@ -509,3 +509,36 @@
     }
   });
 })();
+
+/* ---------- 页脚浮层 ---------- */
+
+(function () {
+  var pops = document.querySelectorAll(".footer-pop");
+  if (!pops.length) return;
+
+  function closeAll() {
+    for (var i = 0; i < pops.length; i++) {
+      pops[i].hidden = true;
+    }
+  }
+
+  var triggers = document.querySelectorAll("[data-footer-pop]");
+  for (var i = 0; i < triggers.length; i++) {
+    triggers[i].addEventListener("click", function () {
+      var name = this.getAttribute("data-footer-pop");
+      closeAll();
+      var pop = document.querySelector('.footer-pop[data-pop="' + name + '"]');
+      if (pop) pop.hidden = false;
+    });
+  }
+
+  for (var j = 0; j < pops.length; j++) {
+    pops[j].addEventListener("click", function (event) {
+      if (event.target === this || event.target.closest(".footer-pop-close")) closeAll();
+    });
+  }
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") closeAll();
+  });
+})();

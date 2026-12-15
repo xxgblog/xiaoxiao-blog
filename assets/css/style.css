@@ -1817,7 +1817,7 @@ body.menu-open .menu-toggle span::after {
 
 .site-footer {
   border-top: 1px solid var(--line);
-  padding: 46px 0 58px;
+  padding: 56px 0 30px;
 }
 
 .footer-inner {
@@ -1826,46 +1826,117 @@ body.menu-open .menu-toggle span::after {
   padding: 0 var(--gutter);
 }
 
-.footer-top {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 40px;
+.footer-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 48px;
+  align-items: start;
 }
 
-.footer-brand {
-  max-width: 340px;
+.footer-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(24px, 2.6vw, 31px);
+  font-weight: 500;
+  line-height: 1.32;
+  color: var(--ink);
 }
 
-.footer-brand .logo {
-  font-size: 22px;
-}
-
-.footer-brand p {
-  margin-top: 12px;
+.footer-rss {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  padding: 8px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
   font-family: var(--serif);
   font-size: 13px;
-  line-height: 1.8;
   color: var(--ink-soft);
+  transition: color 0.2s var(--ease), border-color 0.2s var(--ease), background 0.2s var(--ease);
 }
 
-.footer-links {
+.footer-rss svg {
+  width: 15px;
+  height: 15px;
+}
+
+.footer-rss:hover,
+.footer-rss:focus-visible {
+  color: var(--plum);
+  border-color: var(--plum);
+  background: var(--paper-tint);
+}
+
+.footer-social {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 22px;
-  justify-content: flex-end;
-  max-width: 520px;
+  gap: 10px;
+  margin-top: 26px;
 }
 
-.footer-links a {
+.footer-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: none;
+  color: var(--ink-soft);
+  cursor: pointer;
+  transition: color 0.2s var(--ease), border-color 0.2s var(--ease), background 0.2s var(--ease);
+}
+
+.footer-icon svg {
+  width: 17px;
+  height: 17px;
+}
+
+.footer-icon-glyph {
   font-family: var(--serif);
-  font-size: 14px;
+  font-size: 13px;
+  line-height: 1;
+}
+
+.footer-icon:hover,
+.footer-icon:focus-visible {
+  color: var(--plum);
+  border-color: var(--plum);
+  background: var(--paper-tint);
+}
+
+.footer-nav {
+  display: flex;
+  gap: 56px;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  min-width: 64px;
+}
+
+.footer-col a,
+.footer-col button {
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  font-family: var(--serif);
+  font-size: 13px;
   letter-spacing: 0.02em;
   color: var(--ink-soft);
+  cursor: pointer;
   transition: color 0.2s var(--ease);
 }
 
-.footer-links a:hover {
+.footer-col a:hover,
+.footer-col button:hover,
+.footer-col a:focus-visible,
+.footer-col button:focus-visible {
   color: var(--plum);
 }
 
@@ -1874,7 +1945,7 @@ body.menu-open .menu-toggle span::after {
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  margin-top: 38px;
+  margin-top: 44px;
   padding-top: 18px;
   border-top: 1px solid var(--line);
   font-family: var(--mono);
@@ -1882,12 +1953,82 @@ body.menu-open .menu-toggle span::after {
   color: var(--ink-faint);
 }
 
-.footer-bottom .rss {
+/* 页脚浮层：公众号二维码 / 版权说明 / 注释 */
+
+.footer-pop {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(28, 26, 24, 0.42);
+}
+
+.footer-pop[hidden] {
+  display: none;
+}
+
+.footer-pop-card {
+  width: min(440px, 100%);
+  max-height: 80vh;
+  overflow: auto;
+  padding: 26px 28px;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--paper-raised);
+  box-shadow: var(--shadow-md);
+}
+
+.footer-pop-card h3 {
+  margin: 0 0 12px;
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.footer-pop-card p {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 13px;
+  line-height: 1.9;
   color: var(--ink-soft);
 }
 
-.footer-bottom .rss:hover {
+.footer-pop-card p + p {
+  margin-top: 10px;
+}
+
+.footer-pop-card--qr {
+  width: auto;
+  text-align: center;
+}
+
+.footer-pop-card--qr img {
+  display: block;
+  width: 180px;
+  height: 180px;
+  margin: 0 auto 12px;
+  border: 1px solid var(--line);
+}
+
+.footer-pop-close {
+  margin-top: 18px;
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: none;
+  font-family: var(--serif);
+  font-size: 12px;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+
+.footer-pop-close:hover,
+.footer-pop-close:focus-visible {
   color: var(--plum);
+  border-color: var(--plum);
 }
 
 /* 页脚微信公众号二维码 */
@@ -3471,13 +3612,13 @@ body.menu-open .menu-toggle span::after {
     grid-template-columns: 1fr 1fr;
   }
 
-  .footer-top {
-    flex-direction: column;
-    gap: 26px;
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 34px;
   }
 
-  .footer-links {
-    justify-content: flex-start;
+  .footer-nav {
+    gap: 48px;
   }
 
   .footer-bottom {
