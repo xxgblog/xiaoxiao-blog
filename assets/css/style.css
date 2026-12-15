@@ -2561,7 +2561,7 @@ body.menu-open .menu-toggle span::after {
 }
 
 .project-detail .project-body {
-  max-width: 720px;
+  max-width: none;
   margin-top: 14px;
   font-family: var(--serif);
   font-size: 17px;
@@ -2647,7 +2647,7 @@ body.menu-open .menu-toggle span::after {
 }
 
 .contact-box p {
-  max-width: 560px;
+  max-width: none;
   margin-top: 8px;
   font-size: 13px;
   line-height: 1.75;
