@@ -2572,10 +2572,19 @@ body.menu-open .menu-toggle span::after {
 .project-detail .project-facts {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+  gap: clamp(16px, 4vw, 48px);
   margin-top: 22px;
   padding-top: 18px;
   border-top: 1px solid var(--line);
+  text-align: center;
+}
+
+.project-detail .project-facts div:first-child {
+  text-align: left;
+}
+
+.project-detail .project-facts div:last-child {
+  text-align: right;
 }
 
 .project-detail .project-facts div strong {
@@ -3653,6 +3662,11 @@ body.menu-open .menu-toggle span::after {
 
   .project-detail .project-facts {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .project-detail .project-facts div:first-child,
+  .project-detail .project-facts div:last-child {
+    text-align: left;
   }
 
   .footer-main {
