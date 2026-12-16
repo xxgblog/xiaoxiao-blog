@@ -3902,7 +3902,7 @@ body.menu-open .menu-toggle span::after {
   border-color: var(--plum);
 }
 
-/* 时间线凭证标记 */
+/* 时间线附件标记 */
 .cred-tag {
   display: inline-flex;
   align-items: center;
