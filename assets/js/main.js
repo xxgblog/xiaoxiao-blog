@@ -546,6 +546,9 @@
 /* 时间线凭证：悬停浮层 + 点击灯箱 */
 (function () {
   var CREDS = {
+    "2019": [
+      { src: "assets/img/credentials/2019-bangbang-license.jpg", cap: "邦帮知道（北京）科技有限公司营业执照 · 2019.09.09 成立，2022 年离开北京时注销" }
+    ],
     "2020": [
       { src: "assets/img/credentials/2020-linkedin-card.jpg", cap: "领英中国「感谢有你」感谢卡 · 职场人时间捐赠计划工作组" },
       { src: "assets/img/credentials/2020-linkedin-mentor.jpg", cap: "领英职场导师页面" },
