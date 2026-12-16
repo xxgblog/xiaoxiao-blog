@@ -3890,13 +3890,13 @@ body.menu-open .menu-toggle span::after {
   display: inline-flex;
   align-items: center;
   margin-left: 7px;
-  padding: 1px 7px;
+  padding: 2px 9px;
   border: 1px solid var(--line);
   background: none;
   font-family: var(--mono);
-  font-size: 10px;
-  letter-spacing: 0.04em;
-  color: var(--ink-faint);
+  font-size: 12px;
+  letter-spacing: 0.03em;
+  color: var(--ink-soft);
   vertical-align: 2px;
   white-space: nowrap;
   cursor: pointer;
@@ -4020,5 +4020,5 @@ body.menu-open .menu-toggle span::after {
 
 @media (max-width: 640px) {
   .cred-prev, .cred-next { display: none; }
-  .cred-tag { font-size: 10px; vertical-align: 1px; }
+  .cred-tag { font-size: 11px; vertical-align: 1px; }
 }
