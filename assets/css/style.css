@@ -4162,9 +4162,34 @@ body.menu-open .menu-toggle span::after {
   gap: 10px;
 }
 
-.article-body .gallery--chat figure {
-  width: 100%;
-  max-width: 560px;
+.article-body .gallery--pair {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.article-body .gallery--masonry {
+  display: block;
+  column-count: 3;
+  column-gap: 12px;
+}
+
+.article-body .gallery--masonry figure {
+  margin: 0 0 12px;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+@media (max-width: 820px) {
+  .article-body .gallery--masonry { column-count: 2; }
+}
+
+.article-body img.img-portrait {
+  display: block;
+  width: auto;
+  max-width: min(100%, 560px);
+  max-height: 76vh;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .article-body .post-log {
