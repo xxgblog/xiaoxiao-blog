@@ -542,3 +542,136 @@
     if (event.key === "Escape") closeAll();
   });
 })();
+
+/* 时间线凭证：悬停浮层 + 点击灯箱 */
+(function () {
+  var CREDS = {
+    "2020": [
+      { src: "assets/img/credentials/2020-linkedin-card.jpg", cap: "领英中国「感谢有你」感谢卡 · 职场人时间捐赠计划工作组" },
+      { src: "assets/img/credentials/2020-linkedin-mentor.jpg", cap: "领英职场导师页面" },
+      { src: "assets/img/credentials/2020-linkedin-email.jpg", cap: "领英通知：为 3 位以上学生提供一对一辅导" },
+      { src: "assets/img/credentials/2020-bjut-appointment.jpg", cap: "北京工业大学创新创业学院聘书 · 2020.11 — 2022.11" }
+    ],
+    "2022": [
+      { src: "assets/img/credentials/2022-feishu-flyer.jpg", cap: "飞书飞行家成员 · 2022.04.13" }
+    ],
+    "2024": [
+      { src: "assets/img/credentials/2024-studio-license.jpg", cap: "个体工商户营业执照 · 2024.12" }
+    ]
+  };
+
+  var tags = document.querySelectorAll(".cred-tag[data-cred]");
+  if (!tags.length) return;
+
+  var pop = document.createElement("div");
+  pop.className = "cred-pop";
+  pop.innerHTML = '<img alt="" decoding="async"><span></span>';
+  document.body.appendChild(pop);
+
+  var lb = document.createElement("div");
+  lb.className = "cred-lightbox";
+  lb.innerHTML =
+    '<button class="cred-close" type="button" aria-label="关闭">×</button>' +
+    '<button class="cred-prev" type="button" aria-label="上一张">‹</button>' +
+    '<img alt="">' +
+    '<button class="cred-next" type="button" aria-label="下一张">›</button>' +
+    '<div class="cred-cap"></div>';
+  document.body.appendChild(lb);
+
+  var popImg = pop.querySelector("img");
+  var popCap = pop.querySelector("span");
+  var lbImg = lb.querySelector("img");
+  var lbCap = lb.querySelector(".cred-cap");
+  var cur = [];
+  var idx = 0;
+  var hideTimer = null;
+  var lastTag = null;
+
+  function dataOf(tag) {
+    return CREDS[tag.getAttribute("data-cred")] || [];
+  }
+
+  function place(tag) {
+    var r = tag.getBoundingClientRect();
+    var w = pop.offsetWidth || 244;
+    var left = Math.min(Math.max(12, r.left - 10), window.innerWidth - w - 12);
+    pop.style.left = left + "px";
+    pop.style.top = "0px";
+    var h = pop.offsetHeight;
+    var top = r.bottom + 10;
+    if (top + h > window.innerHeight - 12) top = Math.max(12, r.top - h - 10);
+    pop.style.top = top + "px";
+  }
+
+  function showPop(tag) {
+    clearTimeout(hideTimer);
+    lastTag = tag;
+    var list = dataOf(tag);
+    if (!list.length) return;
+    popImg.src = list[0].src;
+    popCap.textContent = list[0].cap;
+    pop.classList.add("is-open");
+    place(tag);
+  }
+
+  function hidePop(delay) {
+    clearTimeout(hideTimer);
+    hideTimer = setTimeout(function () { pop.classList.remove("is-open"); }, delay || 0);
+  }
+
+  function renderLb() {
+    lbImg.src = cur[idx].src;
+    lbCap.textContent = cur[idx].cap + (cur.length > 1 ? "  ·  " + (idx + 1) + " / " + cur.length : "");
+    var multi = cur.length > 1;
+    lb.querySelector(".cred-prev").style.display = multi ? "" : "none";
+    lb.querySelector(".cred-next").style.display = multi ? "" : "none";
+  }
+
+  function openLb(tag) {
+    var list = dataOf(tag);
+    if (!list.length) return;
+    cur = list;
+    idx = 0;
+    renderLb();
+    lb.classList.add("is-open");
+    document.body.style.overflow = "hidden";
+    hidePop(0);
+  }
+
+  function closeLb() {
+    lb.classList.remove("is-open");
+    document.body.style.overflow = "";
+  }
+
+  function step(d) {
+    if (!cur.length) return;
+    idx = (idx + d + cur.length) % cur.length;
+    renderLb();
+  }
+
+  tags.forEach(function (tag) {
+    tag.addEventListener("mouseenter", function () { showPop(tag); });
+    tag.addEventListener("mouseleave", function () { hidePop(160); });
+    tag.addEventListener("focus", function () { showPop(tag); });
+    tag.addEventListener("blur", function () { hidePop(120); });
+    tag.addEventListener("click", function (e) { e.preventDefault(); openLb(tag); });
+  });
+
+  pop.addEventListener("mouseenter", function () { clearTimeout(hideTimer); });
+  pop.addEventListener("mouseleave", function () { hidePop(160); });
+  pop.addEventListener("click", function () { if (lastTag) openLb(lastTag); });
+
+  lb.addEventListener("click", function (e) { if (e.target === lb) closeLb(); });
+  lb.querySelector(".cred-close").addEventListener("click", closeLb);
+  lb.querySelector(".cred-prev").addEventListener("click", function (e) { e.stopPropagation(); step(-1); });
+  lb.querySelector(".cred-next").addEventListener("click", function (e) { e.stopPropagation(); step(1); });
+
+  document.addEventListener("keydown", function (e) {
+    if (!lb.classList.contains("is-open")) return;
+    if (e.key === "Escape") closeLb();
+    if (e.key === "ArrowLeft") step(-1);
+    if (e.key === "ArrowRight") step(1);
+  });
+
+  window.addEventListener("resize", function () { pop.classList.remove("is-open"); });
+})();
