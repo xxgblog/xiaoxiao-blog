@@ -3885,6 +3885,17 @@ body.menu-open .menu-toggle span::after {
   }
 }
 
+/* 时间线内链 */
+.timeline-link {
+  border-bottom: 1px solid var(--line-strong);
+  transition: color 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+
+.timeline-link:hover {
+  color: var(--plum);
+  border-color: var(--plum);
+}
+
 /* 时间线凭证标记 */
 .cred-tag {
   display: inline-flex;
