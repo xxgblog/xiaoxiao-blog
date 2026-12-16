@@ -5,8 +5,15 @@
     <link>https://xxdblog.com/</link>
     <description>阅读、生活与创造。一座慢慢生长的数字花园。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 17 Dec 2026 00:00:00 +0800</lastBuildDate>
     <atom:link href="https://xxdblog.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>复盘：踏入职场的第一个五年，都做了些什么</title>
+      <link>https://xxdblog.com/posts/first-five-years</link>
+      <guid>https://xxdblog.com/posts/first-five-years</guid>
+      <pubDate>Wed, 17 Dec 2026 00:00:00 +0800</pubDate>
+      <description>从济南一间 11 人的创业公司到北京，从助理到主管，再到创业。五年里做过合同、薪酬、资质、市场，也遇到过几位愿意花时间教我的人。</description>
+    </item>
     <item>
       <title>一个独立顾问的咨询手记：创业7年，我是这样解构职业的</title>
       <link>https://xxdblog.com/posts/consultant-7-years</link>
