@@ -3664,6 +3664,7 @@ body.menu-open .menu-toggle span::after {
     grid-template-columns: 1fr 1fr;
   }
 
+  .project-detail .project-facts div,
   .project-detail .project-facts div:first-child,
   .project-detail .project-facts div:last-child {
     text-align: left;
@@ -3724,6 +3725,11 @@ body.menu-open .menu-toggle span::after {
 
   .project-detail .project-facts {
     grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .project-detail .project-facts div {
+    text-align: left;
   }
 }
 
