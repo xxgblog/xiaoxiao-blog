@@ -557,6 +557,9 @@
     ],
     "2024": [
       { src: "assets/img/credentials/2024-studio-license.jpg", cap: "个体工商户营业执照 · 2024.12" }
+    ],
+    "2026": [
+      { src: "assets/img/credentials/2026-camera-gear.jpg", cap: "佳能单反与松下 Lumix S5M2，以及走到今天的镜头" }
     ]
   };
 
