@@ -3903,6 +3903,17 @@ body.menu-open .menu-toggle span::after {
   transition: color 0.2s var(--ease), border-color 0.2s var(--ease);
 }
 
+.cred-word {
+  border-bottom: 1px dashed var(--line);
+  cursor: help;
+  transition: border-color 0.2s var(--ease), color 0.2s var(--ease);
+}
+
+.cred-word:hover {
+  border-bottom-color: var(--ink-faint);
+  color: var(--ink);
+}
+
 .cred-tag:hover {
   color: var(--ink);
   border-color: var(--ink-faint);

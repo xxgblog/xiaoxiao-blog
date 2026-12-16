@@ -566,7 +566,7 @@
     ]
   };
 
-  var tags = document.querySelectorAll(".cred-tag[data-cred]");
+  var tags = document.querySelectorAll(".cred-tag[data-cred], .cred-word[data-cred]");
   if (!tags.length) return;
 
   var pop = document.createElement("div");
