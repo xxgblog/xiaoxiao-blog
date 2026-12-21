@@ -192,6 +192,10 @@ ol {
   color: var(--gold);
 }
 
+.tag--plum {
+  color: var(--plum-bright);
+}
+
 .arrow-link {
   display: inline-flex;
   align-items: center;
