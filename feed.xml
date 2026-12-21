@@ -5,8 +5,16 @@
     <link>https://xxdblog.com/</link>
     <description>阅读、生活与创造。一座慢慢生长的数字花园。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 17 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0800</lastBuildDate>
     <atom:link href="https://xxdblog.com/feed.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>让它了解我的一切，但不要让它成为我</title>
+      <link>https://xxdblog.com/posts/ai-not-another-me</link>
+      <guid>https://xxdblog.com/posts/ai-not-another-me</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+      <description>用 AI 越久，我越觉得它不该是一个复制出来的我，也不只是听话的手脚；我更需要的，是一群懂我的处境、又各有专业判断的同行者。</description>
+    </item>
     <item>
       <title>审美不是把眼睛练刁，而是把自己活厚</title>
       <link>https://xxdblog.com/posts/how-to-see</link>
@@ -132,69 +140,6 @@
       <guid>https://xxdblog.com/posts/mrtvpp0m92dwql56</guid>
       <pubDate>Sat, 04 Jul 2026 00:00:00 +0800</pubDate>
       <description>图：为了彻底践行 GTD 理念下的 PARA文件管理法，特意做了个牌子提醒自己</description>
-    </item>
-    <item>
-      <title>南大本硕卤面君：利他，最终还是利己！</title>
-      <link>https://xxdblog.com/posts/wsv1mi</link>
-      <guid>https://xxdblog.com/posts/wsv1mi</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0800</pubDate>
-      <description>一场关于职场发展、利他与长期主义的分享。</description>
-    </item>
-    <item>
-      <title>暮色中的专车，与一位前民警的漂泊人生</title>
-      <link>https://xxdblog.com/posts/eqtsukm7is0u2yea</link>
-      <guid>https://xxdblog.com/posts/eqtsukm7is0u2yea</guid>
-      <pubDate>Sat, 18 Oct 2025 00:00:00 +0800</pubDate>
-      <description>那是初夏时节，阳光透过高楼间的缝隙洒下来，在人行道上切割出明明暗暗的格子。女儿刚满半岁，在我怀里不安分地扭动，她还不明白为什么今天爸爸妈妈的话这么少。那天，…</description>
-    </item>
-    <item>
-      <title>公开课《美学》· 杨宁一刷笔记</title>
-      <link>https://xxdblog.com/posts/ndtt74zrhnbi0ctd</link>
-      <guid>https://xxdblog.com/posts/ndtt74zrhnbi0ctd</guid>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 +0800</pubDate>
-      <description>尼采的思想受叔本华很大，大学期间读过叔本华的《作为意志和表象的世界》，据说尼采很喜欢，一晚上读完了。</description>
-    </item>
-    <item>
-      <title>对认知的新认知</title>
-      <link>https://xxdblog.com/posts/gvlv7p8b25ctgei4</link>
-      <guid>https://xxdblog.com/posts/gvlv7p8b25ctgei4</guid>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 +0800</pubDate>
-      <description>此前写过关于认知的一篇思考，现在可以说彻底否定了下面这个文章里的认识。</description>
-    </item>
-    <item>
-      <title>审美，可能是AI无法“涌现”的最后一公里</title>
-      <link>https://xxdblog.com/posts/photography-taste</link>
-      <guid>https://xxdblog.com/posts/photography-taste</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 +0800</pubDate>
-      <description>AI 时代，审美和品味为什么更难被替代？从摄影出发，借电影练习观看，也练习把自己放回画面里。</description>
-    </item>
-    <item>
-      <title>我们无法苛责那些把「彩礼」当成「生育补偿」的女孩们</title>
-      <link>https://xxdblog.com/posts/caili</link>
-      <guid>https://xxdblog.com/posts/caili</guid>
-      <pubDate>Mon, 20 Jul 2026 00:00:00 +0800</pubDate>
-      <description>从彩礼与“生育补偿”谈起：生育困境不只是钱的问题，也关乎性别标签、个体差异与结构性处境。</description>
-    </item>
-    <item>
-      <title>概念认识：门第与官僚，阶层与阶级</title>
-      <link>https://xxdblog.com/posts/au29ru5s4pkrto5g</link>
-      <guid>https://xxdblog.com/posts/au29ru5s4pkrto5g</guid>
-      <pubDate>Thu, 09 Jul 2026 00:00:00 +0800</pubDate>
-      <description>读《波峰与波谷》时，对门第、官僚、阶层与阶级几个概念做的一次梳理。</description>
-    </item>
-    <item>
-      <title>一个女人、一张权力网、一部乱世史</title>
-      <link>https://xxdblog.com/posts/cxfpqsnx1os5e1a1</link>
-      <guid>https://xxdblog.com/posts/cxfpqsnx1os5e1a1</guid>
-      <pubDate>Wed, 08 Jul 2026 00:00:00 +0800</pubDate>
-      <description>这两三年里，断断续续摸了摸哲学和历史方面的书。像《邓小平时代》《天朝的崩溃》《苏格兰》《中国历代政治得失》《东晋门阀政治》《魏晋南北朝》《波峰波谷》，完全没开封的还有《中国通史》《隋唐五代史》…</description>
-    </item>
-    <item>
-      <title>我想了解的那个人，47 岁就去世了</title>
-      <link>https://xxdblog.com/posts/camus-47</link>
-      <guid>https://xxdblog.com/posts/camus-47</guid>
-      <pubDate>Wed, 01 Apr 2026 00:00:00 +0800</pubDate>
-      <description>是我读了他的《局外人》《西西弗神话》两部作品后，唯一一位想探求更多关于他本人境况的一位作家。</description>
     </item>
   </channel>
 </rss>
