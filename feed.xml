@@ -5,8 +5,16 @@
     <link>https://xxdblog.com/</link>
     <description>阅读、生活与创造。一座慢慢生长的数字花园。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0800</lastBuildDate>
     <atom:link href="https://xxdblog.com/feed.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>年终小结</title>
+      <link>https://xxdblog.com/posts/year-end-summary</link>
+      <guid>https://xxdblog.com/posts/year-end-summary</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+      <description>19 条目标，14 条达成，5 条跨年，达成率 74%。一份关于目标、数字与取舍的 2026 年度复盘。</description>
+    </item>
 
     <item>
       <title>让它了解我的一切，但不要让它成为我</title>
